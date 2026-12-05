@@ -51,17 +51,17 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="./style.css">
   </head>
-  <body class="bg-[#111111] text-white min-h-screen cursor-none">
+  <body class="bg-[#111111] text-white min-h-screen cursor-none pb-16 md:pb-0">
     <!-- Canvas para as partículas -->
     <div id="particles-js" class="fixed top-0 left-0 w-full h-full -z-10"></div>
     <!-- Cursor personalizado -->
     <div class="custom-cursor"></div>
     <div class="custom-cursor-follower"></div>
-    <div class="container mx-auto px-4 py-8 relative z-10">
+    <div id="home" class="container mx-auto px-4 py-8 relative z-10">
       <!-- Navegação Centralizada -->
-      <nav class="flex flex-col md:flex-row justify-center items-center mb-20 gap-4 md:gap-8">
+      <nav class="sticky top-0 z-50 -mx-4 px-4 py-3 flex flex-row justify-between md:justify-center items-center mb-20 gap-4 md:gap-8 bg-[#111111]/90 backdrop-blur-md border-b border-gray-800/60">
         <!-- Logo/Título -->
-        <div class="text-xl font-bold mb-4 md:mb-0 md:absolute md:left-4">
+        <div class="text-xl font-bold md:absolute md:left-4">
           <span class="text-white">Matheus Brasil</span>
           <span class="block text-sm text-gray-400">Suporte N2 · IA</span>
         </div>
@@ -95,7 +95,7 @@
         </div>
       </nav>
       <!-- Seção Home e Sobre - ATUALIZADA -->
-      <section class="mb-32 fade-in">
+      <section id="about" class="mb-32 fade-in">
         <div class="flex flex-col md:flex-row gap-8">
           <!-- Imagem - ordem 1 no mobile, ordem 2 no desktop -->
           <div class="order-1 md:order-2 flex flex-col items-center w-full md:w-auto">
@@ -844,6 +844,9 @@
                     </div>
                   </div>
                 </div>
+                <div class="text-center mt-8">
+                  <button id="verMaisProjetos" class="px-6 py-3 bg-transparent border-2 border-[#00ff9d] text-[#00ff9d] font-medium rounded-lg hover:bg-[#00ff9d] hover:text-black transition-all duration-300">Ver mais projetos</button>
+                </div>
               </div>
             </section>
             <section id="contact" class="mb-16 px-4 sm:px-6 lg:px-8">
@@ -984,7 +987,57 @@
               </div>
             </footer>
           </div>
+          <!-- Navbar inferior fixa (mobile) -->
+          <nav class="md:hidden fixed bottom-0 left-0 right-0 z-50 bg-[#111111]/95 backdrop-blur-md border-t border-gray-800" aria-label="Navegação rápida">
+            <div class="flex justify-around items-center py-2">
+              <a href="#home" class="flex flex-col items-center gap-1 px-2 py-1 text-[11px] text-gray-300 hover:text-[#00ff9d] transition-colors"><i class="fas fa-house text-base"></i>Início</a>
+              <a href="#about" class="flex flex-col items-center gap-1 px-2 py-1 text-[11px] text-gray-300 hover:text-[#00ff9d] transition-colors"><i class="fas fa-user text-base"></i>Sobre</a>
+              <a href="#portfolio" class="flex flex-col items-center gap-1 px-2 py-1 text-[11px] text-gray-300 hover:text-[#00ff9d] transition-colors"><i class="fas fa-briefcase text-base"></i>Projetos</a>
+              <a href="./Curriculo-Matheus-Brasil.pdf" download="Curriculo-Matheus-Brasil.pdf" class="flex flex-col items-center gap-1 px-2 py-1 text-[11px] text-gray-300 hover:text-[#00ff9d] transition-colors"><i class="fas fa-file-arrow-down text-base"></i>CV</a>
+              <a href="#contact" class="flex flex-col items-center gap-1 px-2 py-1 text-[11px] text-gray-300 hover:text-[#00ff9d] transition-colors"><i class="fas fa-envelope text-base"></i>Contato</a>
+            </div>
+          </nav>
           <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
           <script src="./script.js"></script>
+          <script>
+            // Ver mais projetos: mostra só os 4 primeiros na visão "Todos"
+            document.addEventListener('DOMContentLoaded', function() {
+              var items = document.querySelectorAll('.portfolio-item');
+              var btn = document.getElementById('verMaisProjetos');
+              if (!items.length || !btn || items.length <= 4) { if (btn) btn.style.display = 'none'; return; }
+              var expanded = false;
+              function activeFilter() {
+                var a = document.querySelector('.portfolio-filter.active');
+                return a ? a.getAttribute('data-filter') : 'all';
+              }
+              function applyLimit() {
+                var filter = activeFilter();
+                items.forEach(function(item, i) {
+                  var match = filter === 'all' || item.getAttribute('data-category') === filter;
+                  if (!expanded && filter === 'all' && i >= 4) {
+                    item.style.display = 'none';
+                  } else if (match) {
+                    item.style.display = 'block';
+                    item.style.opacity = '1';
+                    item.style.transform = 'translateY(0)';
+                  }
+                });
+                btn.style.display = (filter === 'all') ? '' : 'none';
+                btn.textContent = expanded ? 'Ver menos projetos' : 'Ver mais projetos';
+              }
+              btn.addEventListener('click', function() {
+                expanded = !expanded;
+                applyLimit();
+                if (!expanded) {
+                  document.getElementById('portfolio').scrollIntoView({ behavior: 'smooth' });
+                }
+              });
+              document.querySelectorAll('.portfolio-filter').forEach(function(f) {
+                f.addEventListener('click', function() { setTimeout(applyLimit, 350); });
+              });
+              applyLimit();
+              setTimeout(applyLimit, 400);
+            });
+          </script>
   </body>
 </html>
