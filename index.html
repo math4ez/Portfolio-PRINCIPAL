@@ -474,8 +474,12 @@
                   <button class="portfolio-filter px-4 py-2 rounded-full bg-[#222222] hover:bg-[#333333] font-medium transition-all" data-filter="design">Design</button>
                 </div>
                 <!-- Grid de projetos -->
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 portfolio-grid">
-                  <!-- Projeto 1 - Web -->
+                <!-- Projetos em destaque -->
+                <div id="destaquesSection">
+                  <h3 class="text-xl font-bold text-white mb-2">Projetos em destaque</h3>
+                  <p class="text-gray-400 mb-8">Ferramentas e sites com uso real — os projetos mais completos.</p>
+                  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 portfolio-grid">
+<!-- Destaque 1 - web -->
                   <div class="portfolio-item web" data-category="web">
                     <div class="portfolio-card rounded-xl overflow-hidden h-full flex flex-col border border-gray-800 hover:border-[#00ff9d] transition-all duration-300">
                       <div class="relative overflow-hidden">
@@ -523,8 +527,7 @@
                       </div>
                     </div>
                   </div>
-
-                  <!-- Projeto 2 - Mobile -->
+<!-- Destaque 2 - mobile -->
                   <div class="portfolio-item mobile" data-category="mobile">
                     <div class="portfolio-card rounded-xl overflow-hidden h-full flex flex-col border border-gray-800 hover:border-[#00ff9d] transition-all duration-300">
                       <div class="relative overflow-hidden">
@@ -551,8 +554,7 @@
                       </div>
                     </div>
                   </div>
-
-                  <!-- Projeto 3 - Games -->
+<!-- Destaque 3 - games -->
                   <div class="portfolio-item games" data-category="games">
                     <div class="portfolio-card rounded-xl overflow-hidden h-full flex flex-col border border-gray-800 hover:border-[#00ff9d] transition-all duration-300">
                       <div class="relative overflow-hidden">
@@ -579,8 +581,7 @@
                       </div>
                     </div>
                   </div>
-
-                  <!-- Projeto 4 - Web -->
+<!-- Destaque 4 - web -->
                   <div class="portfolio-item web" data-category="web">
                     <div class="portfolio-card rounded-xl overflow-hidden h-full flex flex-col border border-gray-800 hover:border-[#00ff9d] transition-all duration-300">
                       <div class="relative overflow-hidden">
@@ -596,7 +597,7 @@
                       <div class="p-6 flex-grow flex flex-col">
                         <div class="flex-grow">
                           <h3 class="text-xl font-bold mb-2">Tecnologia para 3°idade</h3>
-                          <p class="text-gray-400 mb-4">Plataforma digital para ensino e inclusão da 3°idade no mundo tecnológico.</p>
+                          <p class="text-gray-400 mb-4">Site de inclusão digital para a terceira idade: explica tecnologia com linguagem simples e guia os primeiros passos no mundo digital. Feito em HTML, CSS e JavaScript.</p>
                         </div>
                         <div class="flex justify-between items-center">
                           <a href="https://math4ez.github.io/Projeto-3-idade/" target="_blank" class="text-sm text-[#00ff9d] hover:underline">Ver projeto</a>
@@ -607,120 +608,7 @@
                       </div>
                     </div>
                   </div>
-
-                  <!-- Projeto 5 - Games -->
-                  <div class="portfolio-item games" data-category="games">
-                    <div class="portfolio-card rounded-xl overflow-hidden h-full flex flex-col border border-gray-800 hover:border-[#00ff9d] transition-all duration-300">
-                      <div class="relative overflow-hidden">
-                        <img src="https://i.postimg.cc/Y9mvxLX7/Captura-de-tela-2025-04-13-201505.png" alt="Jogo VR" class="w-full h-48 object-cover transition-transform duration-500 hover:scale-110" />
-                        <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-0 hover:opacity-80 transition-opacity duration-300 flex items-end p-4">
-                          <div class="flex gap-2">
-                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">HTML</span>
-                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">CSS</span>
-                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">JavaScript</span>
-                          </div>
-                        </div>
-                      </div>
-                      <div class="p-6 flex-grow flex flex-col">
-                        <div class="flex-grow">
-                          <h3 class="text-xl font-bold mb-2">Jogo da memória</h3>
-                          <p class="text-gray-400 mb-4">Jogo voltado para treino de símbolos usados no JavaScript.</p>
-                        </div>
-                        <div class="flex justify-between items-center">
-                          <a href="https://math4ez.github.io/jogo-memoria/" target="_blank" class="text-sm text-[#00ff9d] hover:underline">Ver Projeto</a>
-                          <a href="https://github.com/math4ez/jogo-memoria" target="_blank" class="github-icon w-8 h-8 bg-purple-500 rounded-full flex items-center justify-center hover:opacity-80 transition-opacity">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" class="w-5 h-5" alt="GitHub" />
-                          </a>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-
-                  <!-- Projeto 6 - Games -->
-                  <div class="portfolio-item games" data-category="games">
-                    <div class="portfolio-card rounded-xl overflow-hidden h-full flex flex-col border border-gray-800 hover:border-[#00ff9d] transition-all duration-300">
-                      <div class="relative overflow-hidden">
-                        <img src="https://i.postimg.cc/YSj75xrQ/Captura-de-tela-2025-04-13-215510.png" alt="Jogo Mobile" class="w-full h-48 object-cover transition-transform duration-500 hover:scale-110" />
-                        <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-0 hover:opacity-80 transition-opacity duration-300 flex items-end p-4">
-                          <div class="flex gap-2">
-                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">HTML</span>
-                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">CSS</span>
-                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">JavaScript</span>
-                          </div>
-                        </div>
-                      </div>
-                      <div class="p-6 flex-grow flex flex-col">
-                        <div class="flex-grow">
-                          <h3 class="text-xl font-bold mb-2">Anime Fight</h3>
-                          <p class="text-gray-400 mb-4">Jogo de luta 3D com sistema de combate por cartas.</p>
-                        </div>
-                        <div class="flex justify-between items-center">
-                          <a href="https://codepen.io/Matheus-Brasil-the-sasster/full/mydowdX" target="_blank" class="text-sm text-[#00ff9d] hover:underline">Ver projeto</a>
-                          <a href="https://github.com/math4ez/anime-fight/tree/main" target="_blank" class="github-icon w-8 h-8 bg-purple-500 rounded-full flex items-center justify-center hover:opacity-80 transition-opacity">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" class="w-5 h-5" alt="GitHub" />
-                          </a>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-
-                  <!-- Projeto 7 - Games -->
-                  <div class="portfolio-item games" data-category="games">
-                    <div class="portfolio-card rounded-xl overflow-hidden h-full flex flex-col border border-gray-800 hover:border-[#00ff9d] transition-all duration-300">
-                      <div class="relative overflow-hidden">
-                        <img src="https://i.postimg.cc/HxxrPMKN/Captura-de-tela-2025-04-13-215700.png" alt="Jogo Multiplayer" class="w-full h-48 object-cover transition-transform duration-500 hover:scale-110" />
-                        <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-0 hover:opacity-80 transition-opacity duration-300 flex items-end p-4">
-                          <div class="flex gap-2">
-                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">HTML</span>
-                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">CSS</span>
-                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">JavaScript</span>
-                          </div>
-                        </div>
-                      </div>
-                      <div class="p-6 flex-grow flex flex-col">
-                        <div class="flex-grow">
-                          <h3 class="text-xl font-bold mb-2">Desafio Kakegurui</h3>
-                          <p class="text-gray-400 mb-4">Jokenpô estilizado e competitivo contra a CPU.</p>
-                        </div>
-                        <div class="flex justify-between items-center">
-                          <a href="https://codepen.io/Matheus-Brasil-the-sasster/full/wBvRrYO" target="_blank" class="text-sm text-[#00ff9d] hover:underline">Ver projeto</a>
-                          <a href="https://github.com/math4ez/desafio-kakegurui" target="_blank" class="github-icon w-8 h-8 bg-purple-500 rounded-full flex items-center justify-center hover:opacity-80 transition-opacity">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" class="w-5 h-5" alt="GitHub" />
-                          </a>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-
-                  <!-- Projeto 8 - Games -->
-                  <div class="portfolio-item games" data-category="games">
-                    <div class="portfolio-card rounded-xl overflow-hidden h-full flex flex-col border border-gray-800 hover:border-[#00ff9d] transition-all duration-300">
-                      <div class="relative overflow-hidden">
-                        <img src="https://i.postimg.cc/wx5hy5zX/Captura-de-tela-2025-04-13-220058.png" alt="Simulador" class="w-full h-48 object-cover transition-transform duration-500 hover:scale-110" />
-                        <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-0 hover:opacity-80 transition-opacity duration-300 flex items-end p-4">
-                          <div class="flex gap-2">
-                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">HTML</span>
-                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">CSS</span>
-                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">JavaScript</span>
-                          </div>
-                        </div>
-                      </div>
-                      <div class="p-6 flex-grow flex flex-col">
-                        <div class="flex-grow">
-                          <h3 class="text-xl font-bold mb-2">Portal Mistery</h3>
-                          <p class="text-gray-400 mb-4">Simulação de um jogo de portas, onde o objetivo é escapar do alien.</p>
-                        </div>
-                        <div class="flex justify-between items-center">
-                          <a href="https://codepen.io/Matheus-Brasil-the-sasster/full/NPWJggV" target="_blank" class="text-sm text-[#00ff9d] hover:underline">Ver projeto</a>
-                          <a href="https://github.com/math4ez/mistery-portal" target="_blank" class="github-icon w-8 h-8 bg-purple-500 rounded-full flex items-center justify-center hover:opacity-80 transition-opacity">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" class="w-5 h-5" alt="GitHub" />
-                          </a>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-
-                  <!-- Projeto 9 - Design -->
+<!-- Destaque 5 - design -->
                   <div class="portfolio-item design" data-category="design">
                     <div class="portfolio-card rounded-xl overflow-hidden h-full flex flex-col border border-gray-800 hover:border-[#00ff9d] transition-all duration-300">
                       <div class="relative overflow-hidden">
@@ -737,7 +625,7 @@
                       <div class="p-6 flex-grow flex flex-col">
                         <div class="flex-grow">
                           <h3 class="text-xl font-bold mb-2">Sistema de Moedas</h3>
-                          <p class="text-gray-400 mb-4">Design de interface para sistema de conversor de moedas, focado na usuabilidade.</p>
+                          <p class="text-gray-400 mb-4">Conversor de moedas com interface simples e direta: digite o valor, escolha as moedas e veja a conversão na hora.</p>
                         </div>
                         <div class="flex justify-between items-center">
                           <a href="https://codepen.io/Matheus-Brasil-the-sasster/full/yyLQQJg" target="_blank" class="text-sm text-[#00ff9d] hover:underline">Ver projeto</a>
@@ -748,8 +636,7 @@
                       </div>
                     </div>
                   </div>
-
-                  <!-- Projeto 10 - Web -->
+<!-- Destaque 6 - web -->
                   <div class="portfolio-item web" data-category="web">
                     <div class="portfolio-card rounded-xl overflow-hidden h-full flex flex-col border border-gray-800 hover:border-[#00ff9d] transition-all duration-300">
                       <div class="relative overflow-hidden">
@@ -765,7 +652,7 @@
                       <div class="p-6 flex-grow flex flex-col">
                         <div class="flex-grow">
                           <h3 class="text-xl font-bold mb-2">Pomodoro</h3>
-                          <p class="text-gray-400 mb-4">Um método de produtividade que ajuda a gerenciar o tempo e manter o foco em tarefas complexas.</p>
+                          <p class="text-gray-400 mb-4">Timer Pomodoro para gerenciar tempo e foco: ciclos de trabalho e pausa com contagem visual, para manter a concentração em tarefas longas.</p>
                         </div>
                         <div class="flex justify-between items-center">
                           <a href="https://codepen.io/Matheus-Brasil-the-sasster/full/zxYggVo" target="_blank" class="text-sm text-[#00ff9d] hover:underline">Ver projeto</a>
@@ -776,8 +663,122 @@
                       </div>
                     </div>
                   </div>
-
-                  <!-- Projeto 11 - Web -->
+                  </div>
+                </div>
+                <!-- Jogos e experimentos -->
+                <div id="jogosSection" class="mt-16">
+                  <h3 class="text-xl font-bold text-white mb-2">Jogos e experimentos</h3>
+                  <p class="text-gray-400 mb-8">Jogos e experimentos feitos para praticar lógica, front-end e criatividade.</p>
+                  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 portfolio-grid">
+<!-- Jogo 1 - games -->
+                  <div class="portfolio-item games" data-category="games">
+                    <div class="portfolio-card rounded-xl overflow-hidden h-full flex flex-col border border-gray-800 hover:border-[#00ff9d] transition-all duration-300">
+                      <div class="relative overflow-hidden">
+                        <img src="https://i.postimg.cc/Y9mvxLX7/Captura-de-tela-2025-04-13-201505.png" alt="Jogo VR" class="w-full h-48 object-cover transition-transform duration-500 hover:scale-110" />
+                        <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-0 hover:opacity-80 transition-opacity duration-300 flex items-end p-4">
+                          <div class="flex gap-2">
+                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">HTML</span>
+                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">CSS</span>
+                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">JavaScript</span>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="p-6 flex-grow flex flex-col">
+                        <div class="flex-grow">
+                          <h3 class="text-xl font-bold mb-2">Jogo da memória</h3>
+                          <p class="text-gray-400 mb-4">Jogo da memória para treinar os símbolos do JavaScript: vire as cartas, encontre os pares e fixe a sintaxe brincando.</p>
+                        </div>
+                        <div class="flex justify-between items-center">
+                          <a href="https://math4ez.github.io/jogo-memoria/" target="_blank" class="text-sm text-[#00ff9d] hover:underline">Ver Projeto</a>
+                          <a href="https://github.com/math4ez/jogo-memoria" target="_blank" class="github-icon w-8 h-8 bg-purple-500 rounded-full flex items-center justify-center hover:opacity-80 transition-opacity">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" class="w-5 h-5" alt="GitHub" />
+                          </a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+<!-- Jogo 2 - games -->
+                  <div class="portfolio-item games" data-category="games">
+                    <div class="portfolio-card rounded-xl overflow-hidden h-full flex flex-col border border-gray-800 hover:border-[#00ff9d] transition-all duration-300">
+                      <div class="relative overflow-hidden">
+                        <img src="https://i.postimg.cc/YSj75xrQ/Captura-de-tela-2025-04-13-215510.png" alt="Jogo Mobile" class="w-full h-48 object-cover transition-transform duration-500 hover:scale-110" />
+                        <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-0 hover:opacity-80 transition-opacity duration-300 flex items-end p-4">
+                          <div class="flex gap-2">
+                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">HTML</span>
+                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">CSS</span>
+                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">JavaScript</span>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="p-6 flex-grow flex flex-col">
+                        <div class="flex-grow">
+                          <h3 class="text-xl font-bold mb-2">Anime Fight</h3>
+                          <p class="text-gray-400 mb-4">Jogo de luta inspirado em anime, com combate por cartas e animações em CSS. Feito em HTML, CSS e JavaScript.</p>
+                        </div>
+                        <div class="flex justify-between items-center">
+                          <a href="https://codepen.io/Matheus-Brasil-the-sasster/full/mydowdX" target="_blank" class="text-sm text-[#00ff9d] hover:underline">Ver projeto</a>
+                          <a href="https://github.com/math4ez/anime-fight/tree/main" target="_blank" class="github-icon w-8 h-8 bg-purple-500 rounded-full flex items-center justify-center hover:opacity-80 transition-opacity">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" class="w-5 h-5" alt="GitHub" />
+                          </a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+<!-- Jogo 3 - games -->
+                  <div class="portfolio-item games" data-category="games">
+                    <div class="portfolio-card rounded-xl overflow-hidden h-full flex flex-col border border-gray-800 hover:border-[#00ff9d] transition-all duration-300">
+                      <div class="relative overflow-hidden">
+                        <img src="https://i.postimg.cc/HxxrPMKN/Captura-de-tela-2025-04-13-215700.png" alt="Jogo Multiplayer" class="w-full h-48 object-cover transition-transform duration-500 hover:scale-110" />
+                        <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-0 hover:opacity-80 transition-opacity duration-300 flex items-end p-4">
+                          <div class="flex gap-2">
+                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">HTML</span>
+                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">CSS</span>
+                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">JavaScript</span>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="p-6 flex-grow flex flex-col">
+                        <div class="flex-grow">
+                          <h3 class="text-xl font-bold mb-2">Desafio Kakegurui</h3>
+                          <p class="text-gray-400 mb-4">Jokenpô estilizado no tema de Kakegurui: pedra, papel e tesoura contra a CPU, com placar e visual do anime.</p>
+                        </div>
+                        <div class="flex justify-between items-center">
+                          <a href="https://codepen.io/Matheus-Brasil-the-sasster/full/wBvRrYO" target="_blank" class="text-sm text-[#00ff9d] hover:underline">Ver projeto</a>
+                          <a href="https://github.com/math4ez/desafio-kakegurui" target="_blank" class="github-icon w-8 h-8 bg-purple-500 rounded-full flex items-center justify-center hover:opacity-80 transition-opacity">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" class="w-5 h-5" alt="GitHub" />
+                          </a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+<!-- Jogo 4 - games -->
+                  <div class="portfolio-item games" data-category="games">
+                    <div class="portfolio-card rounded-xl overflow-hidden h-full flex flex-col border border-gray-800 hover:border-[#00ff9d] transition-all duration-300">
+                      <div class="relative overflow-hidden">
+                        <img src="https://i.postimg.cc/wx5hy5zX/Captura-de-tela-2025-04-13-220058.png" alt="Simulador" class="w-full h-48 object-cover transition-transform duration-500 hover:scale-110" />
+                        <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-0 hover:opacity-80 transition-opacity duration-300 flex items-end p-4">
+                          <div class="flex gap-2">
+                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">HTML</span>
+                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">CSS</span>
+                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">JavaScript</span>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="p-6 flex-grow flex flex-col">
+                        <div class="flex-grow">
+                          <h3 class="text-xl font-bold mb-2">Portal Mistery</h3>
+                          <p class="text-gray-400 mb-4">Jogo das portas: escolha a porta certa para escapar do alien — um erro e o jogo recomeça. Feito em HTML, CSS e JavaScript.</p>
+                        </div>
+                        <div class="flex justify-between items-center">
+                          <a href="https://codepen.io/Matheus-Brasil-the-sasster/full/NPWJggV" target="_blank" class="text-sm text-[#00ff9d] hover:underline">Ver projeto</a>
+                          <a href="https://github.com/math4ez/mistery-portal" target="_blank" class="github-icon w-8 h-8 bg-purple-500 rounded-full flex items-center justify-center hover:opacity-80 transition-opacity">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" class="w-5 h-5" alt="GitHub" />
+                          </a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+<!-- Jogo 5 - web -->
                   <div class="portfolio-item web" data-category="web">
                     <div class="portfolio-card rounded-xl overflow-hidden h-full flex flex-col border border-gray-800 hover:border-[#00ff9d] transition-all duration-300">
                       <div class="relative overflow-hidden">
@@ -793,7 +794,7 @@
                       <div class="p-6 flex-grow flex flex-col">
                         <div class="flex-grow">
                           <h3 class="text-xl font-bold mb-2">1°portfólio</h3>
-                          <p class="text-gray-400 mb-4">Primeiro projeto realizado no 1° semestre da faculdade, com intuito de se ambientar com as linguagens de programação.</p>
+                          <p class="text-gray-400 mb-4">Meu primeiro portfólio, feito no 1º semestre da faculdade para praticar HTML, CSS e JavaScript e apresentar meus primeiros projetos.</p>
                         </div>
                         <div class="flex justify-between items-center">
                           <a href="https://math4ez.github.io/portfolio00/" target="_blank" class="text-sm text-[#00ff9d] hover:underline">Ver projeto</a>
@@ -804,9 +805,10 @@
                       </div>
                     </div>
                   </div>
+                  </div>
                 </div>
                 <div class="text-center mt-8">
-                  <button id="verMaisProjetos" class="px-6 py-3 bg-transparent border-2 border-[#00ff9d] text-[#00ff9d] font-medium rounded-lg hover:bg-[#00ff9d] hover:text-black transition-all duration-300">Ver mais projetos</button>
+                  <button id="verMaisProjetos" class="px-6 py-3 bg-transparent border-2 border-[#00ff9d] text-[#00ff9d] font-medium rounded-lg hover:bg-[#00ff9d] hover:text-black transition-all duration-300">Ver jogos e experimentos</button>
                 </div>
               </div>
             </section>
@@ -961,30 +963,36 @@
           <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
           <script src="./script.js"></script>
           <script>
-            // Ver mais projetos: mostra só os 4 primeiros na visão "Todos"
+            // Projetos: destaques sempre visíveis; jogos e experimentos atrás do botão
             document.addEventListener('DOMContentLoaded', function() {
-              var items = document.querySelectorAll('.portfolio-item');
+              var destaques = document.getElementById('destaquesSection');
+              var jogos = document.getElementById('jogosSection');
               var btn = document.getElementById('verMaisProjetos');
-              if (!items.length || !btn || items.length <= 4) { if (btn) btn.style.display = 'none'; return; }
+              if (!destaques || !jogos || !btn) return;
               var expanded = false;
               function activeFilter() {
                 var a = document.querySelector('.portfolio-filter.active');
                 return a ? a.getAttribute('data-filter') : 'all';
               }
+              function sectionHasVisible(section) {
+                var items = section.querySelectorAll('.portfolio-item');
+                for (var i = 0; i < items.length; i++) {
+                  if (items[i].style.display !== 'none') return true;
+                }
+                return false;
+              }
               function applyLimit() {
                 var filter = activeFilter();
-                items.forEach(function(item, i) {
-                  var match = filter === 'all' || item.getAttribute('data-category') === filter;
-                  if (!expanded && filter === 'all' && i >= 4) {
-                    item.style.display = 'none';
-                  } else if (match) {
-                    item.style.display = 'block';
-                    item.style.opacity = '1';
-                    item.style.transform = 'translateY(0)';
-                  }
-                });
-                btn.style.display = (filter === 'all') ? '' : 'none';
-                btn.textContent = expanded ? 'Ver menos projetos' : 'Ver mais projetos';
+                if (filter === 'all') {
+                  destaques.style.display = '';
+                  jogos.style.display = expanded ? '' : 'none';
+                  btn.style.display = '';
+                  btn.textContent = expanded ? 'Ver menos projetos' : 'Ver jogos e experimentos';
+                } else {
+                  btn.style.display = 'none';
+                  destaques.style.display = sectionHasVisible(destaques) ? '' : 'none';
+                  jogos.style.display = sectionHasVisible(jogos) ? '' : 'none';
+                }
               }
               btn.addEventListener('click', function() {
                 expanded = !expanded;
