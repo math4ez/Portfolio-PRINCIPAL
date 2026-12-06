@@ -125,6 +125,9 @@ h3 { margin: 0; font-size: 1.28rem; }
 .project-card[hidden] { display: none; }
 .project-card > img, .project-visual { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: var(--card-2); }
 .project-card > img.image-top { object-position: top center; }
+.project-card > img.image-focus-moedas { object-position: center 62%; }
+.project-card > img.image-focus-memoria { object-position: center 30%; }
+.project-card > img.image-focus-anime { object-position: center 50%; }
 .document-visual {
   display: flex; flex-direction: column; justify-content: center; gap: 14px; padding: 24px;
   background: linear-gradient(135deg, #17352a, #141a17 68%);
