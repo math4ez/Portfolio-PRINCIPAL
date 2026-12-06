@@ -460,3 +460,11 @@ body {
   .project-card:hover, .skill-card:hover, .education-card:hover, .proof-list li:hover { transform: none; }
   .mobile-nav { box-shadow: 0 -14px 34px rgba(0,0,0,.28); }
 }
+
+.language-note {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 12px;
+  margin: 18px 0 0; padding-top: 16px;
+  border-top: 1px solid rgba(255,255,255,.07); color: var(--muted);
+}
+.language-note strong { color: var(--accent); }
+.language-note span::before { content: "·"; margin-right: 12px; color: var(--muted-2); }
