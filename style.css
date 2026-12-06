@@ -60,7 +60,7 @@ button, input, textarea { font: inherit; }
 .hero {
   display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(280px, .75fr);
   gap: clamp(36px, 7vw, 88px); align-items: center;
-  padding: clamp(56px, 9vw, 108px) 0 clamp(48px, 7vw, 84px);
+  padding: clamp(44px, 7vw, 76px) 0 clamp(36px, 5vw, 56px);
 }
 .eyebrow {
   margin: 0 0 12px; color: var(--accent); font-size: .82rem; font-weight: 850;
@@ -90,22 +90,25 @@ h3 { margin: 0; font-size: 1.28rem; }
 
 .proof-list {
   display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px;
-  max-width: 720px; margin: 34px 0 0; padding: 0; list-style: none;
+  max-width: 720px; margin: 28px 0 0; padding: 0; list-style: none;
 }
 .proof-list li { padding: 16px; border: 1px solid var(--border); border-radius: 14px; background: rgba(255,255,255,.025); }
 .proof-list strong, .proof-list span { display: block; }
 .proof-list strong { font-size: 1.05rem; }
 .proof-list span { color: var(--muted); font-size: .88rem; line-height: 1.35; }
 
-.hero-photo { margin: 0; }
-.hero-photo img {
-  width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 28px;
+.hero-photo {
+  margin: 0; overflow: hidden; border-radius: 28px;
   border: 1px solid rgba(0,230,154,.45); box-shadow: var(--shadow);
 }
+.hero-photo img {
+  width: 100%; height: auto; aspect-ratio: 1; object-fit: cover;
+  transform: scale(1.38); transform-origin: center 66%;
+}
 
-.section { padding: clamp(54px, 8vw, 92px) 0; scroll-margin-top: 84px; }
+.section { padding: clamp(46px, 6.5vw, 72px) 0; scroll-margin-top: 84px; }
 .section + .section { border-top: 1px solid rgba(255,255,255,.07); }
-.section-heading { max-width: 820px; margin-bottom: 30px; }
+.section-heading { max-width: 820px; margin-bottom: 24px; }
 .section-heading > p:last-child { color: var(--muted); margin: 14px 0 0; font-size: 1.05rem; }
 
 .filters { display: flex; flex-wrap: wrap; gap: 10px; }
@@ -128,6 +131,11 @@ h3 { margin: 0; font-size: 1.28rem; }
 .project-card > img.image-focus-moedas { object-position: center 62%; }
 .project-card > img.image-focus-memoria { object-position: center 30%; }
 .project-card > img.image-focus-anime { object-position: center 50%; }
+.project-media { overflow: hidden; aspect-ratio: 16 / 9; background: var(--card-2); }
+.project-media img { width: 100%; height: 100%; object-fit: cover; }
+.project-media img.image-zoom-detector { transform: scale(1.45); transform-origin: center 45%; }
+.project-media img.image-zoom-triagem { transform: scale(1.35); transform-origin: center 48%; }
+.project-media img.image-zoom-ifoot { object-position: top center; transform: scale(1.30); transform-origin: center top; }
 .document-visual {
   display: flex; flex-direction: column; justify-content: center; gap: 14px; padding: 24px;
   background: linear-gradient(135deg, #17352a, #141a17 68%);
@@ -149,7 +157,7 @@ h3 { margin: 0; font-size: 1.28rem; }
 .timeline { border-top: 1px solid var(--border); }
 .timeline-item {
   display: grid; grid-template-columns: minmax(240px, .8fr) minmax(0, 1.2fr); gap: 36px;
-  padding: 28px 0; border-bottom: 1px solid var(--border);
+  padding: 22px 0; border-bottom: 1px solid var(--border);
 }
 .timeline-item > p { margin: 0; color: var(--muted); }
 .meta { margin: 7px 0 0; color: var(--muted-2); font-size: .94rem; }
@@ -195,6 +203,10 @@ h3 { margin: 0; font-size: 1.28rem; }
 .footer-wrap nav { display: flex; flex-wrap: wrap; gap: 20px; }
 .mobile-nav { display: none; }
 
+@media (min-width: 981px) {
+  .hero-cv { display: none; }
+}
+
 @media (max-width: 980px) {
   .main-nav { display: none; }
   .hero { grid-template-columns: 1fr; }
@@ -212,8 +224,7 @@ h3 { margin: 0; font-size: 1.28rem; }
   .brand small { display: none; }
   .nav-cv { padding: 8px 12px; }
   .hero { padding-top: 44px; gap: 32px; }
-  .hero-photo { order: -1; width: min(190px, 58vw); }
-  .hero-photo img { border-radius: 22px; }
+  .hero-photo { order: -1; width: min(190px, 58vw); border-radius: 22px; }
   .proof-list { grid-template-columns: 1fr; }
   .proof-list li { display: flex; align-items: baseline; gap: 10px; }
   .project-grid, .skills-grid { grid-template-columns: 1fr; }
