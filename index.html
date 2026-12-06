@@ -55,7 +55,7 @@
       </a>
       <nav class="main-nav" aria-label="Navegação principal">
         <a href="#portfolio">Projetos</a>
-        <a href="#portfolio" data-filter-link="ia">IA</a>
+        <a href="#portfolio" data-filter-link="ia">IA e automação</a>
         <a href="#experiencia">Experiência</a>
         <a href="#competencias">Competências</a>
         <a href="#formacao">Formação</a>
@@ -74,7 +74,7 @@
         <p class="hero-text">Atuo com redes, Active Directory, Windows Server e SLA em ambiente crítico. Também construo projetos de IA e automação com Python, dados e demos que podem ser testadas.</p>
 
         <div class="hero-actions">
-          <a class="button button-primary" href="#portfolio" data-filter-link="ia">Ver projetos de IA</a>
+          <a class="button button-primary" href="#portfolio" data-filter-link="ia">Ver projetos de IA e automação</a>
           <a class="button button-secondary hero-cv" href="./Curriculo-Matheus-Brasil.pdf" download="Curriculo-Matheus-Brasil.pdf">Baixar CV</a>
         </div>
 
@@ -84,7 +84,7 @@
         </details>
 
         <ul class="proof-list" aria-label="Resumo profissional">
-          <li><strong>2</strong><span>projetos de IA com demo</span></li>
+          <li><strong>3</strong><span>projetos de IA e automação com demo</span></li>
           <li><strong>TRT1-RJ</strong><span>suporte N2 via Stefanini</span></li>
           <li><strong>Senac</strong><span>pós em Governança e Gestão de TI</span></li>
         </ul>
@@ -104,7 +104,7 @@
 
       <div class="filters" role="group" aria-label="Filtrar projetos">
         <button type="button" class="filter-button is-active" data-filter="all" aria-pressed="true">Todos</button>
-        <button type="button" class="filter-button" data-filter="ia" aria-pressed="false">IA</button>
+        <button type="button" class="filter-button" data-filter="ia" aria-pressed="false">IA e automação</button>
         <button type="button" class="filter-button" data-filter="web" aria-pressed="false">Web e apps</button>
         <button type="button" class="filter-button" data-filter="games" aria-pressed="false">Jogos</button>
       </div>
@@ -138,6 +138,21 @@
             <div class="project-links">
               <a href="./triagem-ia/">Testar demo</a>
               <a href="https://github.com/math4ez/triagem-ia-chamados-suporte" target="_blank" rel="noopener noreferrer">Ver código</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="ia" data-featured="true">
+          <img src="./assets/relatorio-chamados.webp" alt="Tela do gerador automático de relatório de chamados com indicadores de resolução e SLA" width="800" height="450" loading="lazy" decoding="async">
+          <div class="project-body">
+            <p class="project-kicker">Automação · Dados</p>
+            <h3>Relatório automático de chamados</h3>
+            <p>Transforma CSV ou Excel de chamados em indicadores de volume, resolução, tempo médio e SLA, com relatório formatado.</p>
+            <p class="project-result">240 chamados sintéticos na demo: 87,1% resolvidos e 86,6% dentro do SLA.</p>
+            <ul class="tags" aria-label="Tecnologias"><li>Python</li><li>pandas</li><li>openpyxl</li><li>Streamlit</li></ul>
+            <div class="project-links">
+              <a href="./relatorio-chamados/">Testar demo</a>
+              <a href="https://github.com/math4ez/relatorio-automatico-chamados-suporte" target="_blank" rel="noopener noreferrer">Ver código</a>
             </div>
           </div>
         </article>
@@ -188,7 +203,7 @@
           </div>
         </article>
 
-        <article class="project-card" data-category="games" data-featured="true">
+        <article class="project-card" data-category="games" data-featured="false" hidden>
           <img src="./assets/quiz.webp" alt="Tela inicial do jogo Quiz" width="800" height="450" loading="lazy" decoding="async">
           <div class="project-body">
             <p class="project-kicker">Jogo · Web</p>
@@ -322,7 +337,7 @@
         </article>
         <article class="skill-card">
           <h3>IA e dados</h3>
-          <ul class="tags"><li>Python</li><li>scikit-learn</li><li>TF-IDF</li><li>Fundamentos de IA no Azure</li><li>SQL e MySQL</li><li>Excel para análise</li></ul>
+          <ul class="tags"><li>Python</li><li>scikit-learn</li><li>pandas</li><li>Automação de relatórios</li><li>Fundamentos de IA no Azure</li><li>SQL e MySQL</li><li>Excel para análise</li></ul>
         </article>
         <article class="skill-card">
           <h3>Governança e gestão</h3>

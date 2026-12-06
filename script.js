@@ -6,7 +6,7 @@
   const filterStatus = document.getElementById('filterStatus');
   const labels = {
     all: 'projetos',
-    ia: 'projetos de IA',
+    ia: 'projetos de IA e automação',
     web: 'projetos web e apps',
     games: 'jogos'
   };
