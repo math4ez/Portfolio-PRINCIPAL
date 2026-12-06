@@ -94,6 +94,69 @@
 
   renderProjects();
 
+  const coursesTrack = document.getElementById('coursesTrack');
+  const coursesPrev = document.querySelector('[data-courses-prev]');
+  const coursesNext = document.querySelector('[data-courses-next]');
+  const coursesProgress = document.querySelector('[data-courses-progress]');
+
+  if (coursesTrack && coursesPrev && coursesNext) {
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    function updateCoursesUi() {
+      const maxScroll = coursesTrack.scrollWidth - coursesTrack.clientWidth;
+      const ratio = maxScroll > 0 ? coursesTrack.scrollLeft / maxScroll : 0;
+      const visibleRatio = coursesTrack.scrollWidth > 0
+        ? Math.min(1, coursesTrack.clientWidth / coursesTrack.scrollWidth)
+        : 1;
+      coursesPrev.disabled = coursesTrack.scrollLeft <= 2;
+      coursesNext.disabled = coursesTrack.scrollLeft >= maxScroll - 2;
+      if (coursesProgress) {
+        coursesProgress.style.width = `${Math.max(18, visibleRatio * 100)}%`;
+        coursesProgress.style.transform = `translateX(${ratio * (100 / Math.max(visibleRatio, .18) - 100)}%)`;
+      }
+    }
+
+    function moveCourses(direction) {
+      const card = coursesTrack.querySelector('.course-card');
+      const distance = card ? card.getBoundingClientRect().width + 16 : coursesTrack.clientWidth * .8;
+      coursesTrack.scrollBy({ left: direction * distance, behavior: reduceMotion ? 'auto' : 'smooth' });
+    }
+
+    coursesPrev.addEventListener('click', () => moveCourses(-1));
+    coursesNext.addEventListener('click', () => moveCourses(1));
+    coursesTrack.addEventListener('scroll', updateCoursesUi, { passive: true });
+    coursesTrack.addEventListener('keydown', (event) => {
+      if (event.key === 'ArrowRight') { event.preventDefault(); moveCourses(1); }
+      if (event.key === 'ArrowLeft') { event.preventDefault(); moveCourses(-1); }
+    });
+    window.addEventListener('resize', updateCoursesUi);
+
+    let dragging = false;
+    let dragStartX = 0;
+    let dragStartScroll = 0;
+    coursesTrack.addEventListener('pointerdown', (event) => {
+      if (event.pointerType !== 'mouse' || event.button !== 0) return;
+      dragging = true;
+      dragStartX = event.clientX;
+      dragStartScroll = coursesTrack.scrollLeft;
+      coursesTrack.classList.add('is-dragging');
+      coursesTrack.setPointerCapture(event.pointerId);
+    });
+    coursesTrack.addEventListener('pointermove', (event) => {
+      if (!dragging) return;
+      coursesTrack.scrollLeft = dragStartScroll - (event.clientX - dragStartX);
+    });
+    const stopDragging = () => {
+      dragging = false;
+      coursesTrack.classList.remove('is-dragging');
+      updateCoursesUi();
+    };
+    coursesTrack.addEventListener('pointerup', stopDragging);
+    coursesTrack.addEventListener('pointercancel', stopDragging);
+
+    updateCoursesUi();
+  }
+
   const year = document.getElementById('year');
   if (year) year.textContent = String(new Date().getFullYear());
 

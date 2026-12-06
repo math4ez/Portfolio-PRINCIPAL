@@ -404,13 +404,24 @@
         </article>
       </div>
 
-      <h3 class="courses-title">Cursos selecionados</h3>
-      <div class="courses" aria-label="Cursos concluídos">
-        <article><div><h3>AI-900 — Fundamentos de IA no Azure</h3><p>Fundação Bradesco · dez/2026 · 16h</p></div><span>Concluído</span></article>
-        <article><div><h3>Microsoft 365</h3><p>LinkedIn Learning · dez/2026 · 19h</p></div><span>Concluído</span></article>
-        <article><div><h3>ITIL 4</h3><p>Udemy · ago/2025</p></div><span>Concluído</span></article>
-        <article><div><h3>Excel com IA</h3><p>DIO / Santander · jun/2025</p></div><span>Concluído</span></article>
-        <article><div><h3>Banco de dados com SQL</h3><p>Udemy</p></div><span>Concluído</span></article>
+      <div class="courses-carousel" aria-roledescription="carrossel" aria-label="Cursos concluídos">
+        <div class="courses-toolbar">
+          <p><span aria-hidden="true">↔</span> Arraste para explorar</p>
+          <div class="courses-controls">
+            <button type="button" class="courses-button" data-courses-prev aria-label="Ver cursos anteriores" aria-controls="coursesTrack">←</button>
+            <button type="button" class="courses-button" data-courses-next aria-label="Ver próximos cursos" aria-controls="coursesTrack">→</button>
+          </div>
+        </div>
+        <div class="courses-viewport">
+          <div class="courses" id="coursesTrack" tabindex="0" aria-label="Lista horizontal de cursos concluídos">
+            <article class="course-card"><div class="course-card-top"><span class="course-number">01</span><span class="course-category">IA</span></div><h3>AI-900 — Fundamentos de IA no Azure</h3><p>Fundação Bradesco · dez/2026 · 16h</p><span class="course-status">Concluído</span></article>
+            <article class="course-card"><div class="course-card-top"><span class="course-number">02</span><span class="course-category">Produtividade</span></div><h3>Microsoft 365</h3><p>LinkedIn Learning · dez/2026 · 19h</p><span class="course-status">Concluído</span></article>
+            <article class="course-card"><div class="course-card-top"><span class="course-number">03</span><span class="course-category">Gestão</span></div><h3>ITIL 4</h3><p>Udemy · ago/2025</p><span class="course-status">Concluído</span></article>
+            <article class="course-card"><div class="course-card-top"><span class="course-number">04</span><span class="course-category">Dados</span></div><h3>Excel com IA</h3><p>DIO / Santander · jun/2025</p><span class="course-status">Concluído</span></article>
+            <article class="course-card"><div class="course-card-top"><span class="course-number">05</span><span class="course-category">Banco de dados</span></div><h3>Banco de dados com SQL</h3><p>Udemy</p><span class="course-status">Concluído</span></article>
+          </div>
+        </div>
+        <div class="courses-progress" aria-hidden="true"><span data-courses-progress></span></div>
       </div>
     </section>
 
