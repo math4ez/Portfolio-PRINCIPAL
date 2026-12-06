@@ -1,1091 +1,428 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Matheus Brasil - Analista de Suporte N2 | IA e Governança de TI</title>
-    <meta name="description" content="Portfólio de Matheus Brasil, Analista de Suporte N2 com foco em IA e Governança de TI">
-    <meta property="og:title" content="Matheus Brasil — Analista de Suporte N2 | IA e Governança de TI">
-    <meta property="og:description" content="Portfólio de Matheus Brasil, Analista de Suporte N2 no TRT1-RJ com foco em IA e Governança de TI.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://math4ez.github.io/Portfolio-PRINCIPAL/">
-    <meta property="og:image" content="https://math4ez.github.io/Portfolio-PRINCIPAL/og-image.png">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Matheus Brasil — Analista de Suporte N2 | IA e Governança de TI">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:image" content="https://math4ez.github.io/Portfolio-PRINCIPAL/og-image.png">
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "Matheus Brasil",
-      "jobTitle": "Analista de Suporte N2",
-      "worksFor": {
-        "@type": "Organization",
-        "name": "Tribunal Regional do Trabalho da 1ª Região (TRT1-RJ) / Stefanini"
-      },
-      "url": "https://math4ez.github.io/Portfolio-PRINCIPAL/",
-      "sameAs": [
-        "https://www.linkedin.com/in/matheus-brasil-8a0528203/",
-        "https://github.com/math4ez",
-        "https://www.instagram.com/math_br2"
-      ],
-      "knowsAbout": ["Suporte N2", "Infraestrutura de TI", "Governança de TI", "ITIL 4", "Inteligência Artificial", "Azure", "Active Directory", "Redes"],
-      "alumniOf": [
-        {"@type": "EducationalOrganization", "name": "UNISUAM"},
-        {"@type": "EducationalOrganization", "name": "UNIRIO"},
-        {"@type": "EducationalOrganization", "name": "SENAC São Paulo"}
-      ]
-    }
-    </script>
-    <link rel="icon" type="image/png" href="./favicon.png">
-    <meta name="theme-color" content="#111111">
-    <!-- Fontes -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
-    <!-- CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="./style.css">
-  </head>
-  <body class="bg-[#111111] text-white min-h-screen cursor-none pb-16 md:pb-0">
-    <!-- Canvas para as partículas -->
-    <div id="particles-js" class="fixed top-0 left-0 w-full h-full -z-10"></div>
-    <!-- Cursor personalizado -->
-    <div class="custom-cursor"></div>
-    <div class="custom-cursor-follower"></div>
-    <div id="home" class="container mx-auto px-4 py-8 relative z-10">
-      <!-- Navegação Centralizada -->
-      <nav class="sticky top-0 z-50 -mx-4 px-4 py-3 flex flex-row justify-between items-center mb-20 gap-4 md:gap-8 bg-[#111111]/90 backdrop-blur-md border-b border-gray-800/60">
-        <!-- Logo/Título -->
-        <div class="text-xl font-bold shrink-0">
-          <span class="text-white">Matheus Brasil</span>
-          <span class="block text-sm text-gray-400">Suporte N2 · IA</span>
-        </div>
-        <!-- Menu Desktop Centralizado -->
-        <div class="hidden md:flex flex-1 flex-wrap justify-center space-x-4 lg:space-x-6">
-          <a href="#home" class="text-[#00ff9d] hover:opacity-80 transition-opacity">HOME</a>
-          <a href="#about" class="hover:text-[#00ff9d] transition-colors">SOBRE</a>
-          <a href="#skills" class="hover:text-[#00ff9d] transition-colors">EXPERIÊNCIA</a>
-          <a href="#technology" class="hover:text-[#00ff9d] transition-colors">TECNOLOGIAS</a>
-          <a href="#certifications" class="hover:text-[#00ff9d] transition-colors">CERTIFICAÇÕES</a>
-          <a href="#portfolio" class="hover:text-[#00ff9d] transition-colors">PROJETOS</a>
-          <a href="#portfolio" id="navIaLink" class="hover:text-[#00ff9d] transition-colors">IA</a>
-          <a href="#contact" class="hover:text-[#00ff9d] transition-colors">CONTATO</a>
-        </div>
-      </nav>
-      <!-- Seção Home e Sobre - ATUALIZADA -->
-      <section id="about" class="mb-32 fade-in">
-        <div class="flex flex-col md:flex-row gap-8">
-          <!-- Imagem - ordem 1 no mobile, ordem 2 no desktop -->
-          <div class="order-1 md:order-2 flex flex-col items-center w-full md:w-auto">
-            <!-- Foto quadrada com efeito de hover -->
-            <div class="relative mb-6 w-64 h-64 md:w-96 md:h-96 group transition-all duration-300 hover:scale-105">
-              <div class="absolute inset-0 border-4 border-white shadow-2xl shadow-[#00ff9d]/40 overflow-hidden">
-                <img src="https://i.postimg.cc/RF8Rw4Xg/Captura-de-tela-2025-03-30-214203.png" alt="Matheus Brasil - Analista de Suporte N2" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
-              </div>
-              <div class="absolute inset-0 border-2 border-[#00ff9d] pointer-events-none"></div>
-            </div>
-            <!-- Ícones de tecnologias centralizados -->
-            <div class="flex flex-wrap justify-center gap-4 w-full max-w-md px-4">
-              <a href="#" class="tech-icon" aria-label="CSS">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" class="w-10 h-10 hover:scale-110 transition-transform" alt="CSS" />
-              </a>
-              <a href="#" class="tech-icon" aria-label="HTML">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" class="w-10 h-10 hover:scale-110 transition-transform" alt="HTML" />
-              </a>
-              <a href="#" class="tech-icon" aria-label="JavaScript">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" class="w-10 h-10 hover:scale-110 transition-transform" alt="JavaScript" />
-              </a>
-              <a href="#" class="tech-icon" aria-label="Python">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" class="w-10 h-10 hover:scale-110 transition-transform" alt="Python" />
-              </a>
-              <a href="#" class="tech-icon" aria-label="Azure">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" class="w-10 h-10 hover:scale-110 transition-transform" alt="Azure" />
-              </a>
-              <a href="#" class="tech-icon" aria-label="TypeScript">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-plain.svg" class="w-10 h-10 hover:scale-110 transition-transform" alt="TypeScript" />
-              </a>
-              <a href="#" class="tech-icon" aria-label="PHP">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" class="w-10 h-10 hover:scale-110 transition-transform" alt="PHP" />
-              </a>
-              <a href="#" class="tech-icon" aria-label="MySQL">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" class="w-10 h-10 hover:scale-110 transition-transform" alt="MySQL" />
-              </a>
-            </div>
-          </div>
-          <!-- Texto - ordem 2 no mobile, ordem 1 no desktop -->
-          <div class="order-2 md:order-1 flex-1">
-            <!-- Título e saudação -->
-            <div class="mb-8">
-              <p class="text-xl font-light text-gray-300 mb-2"> Olá, eu sou </p>
-              <h1 class="text-5xl font-bold mb-2 text-white"> Matheus Brasil <span class="text-[#00ff9d]">:)</span>
-              </h1>
-              <div class="h-12">
-                <span id="typewriter" class="text-3xl font-mono text-[#00ff9d] border-r-2 border-[#00ff9d]"></span>
-              </div>
-            </div>
-            <!-- Botão Saiba mais sobre mim -->
-            <div class="mb-6">
-              <button id="saibaMaisBtn" aria-expanded="false" aria-controls="sobreContent" class="flex items-center px-4 py-2 bg-transparent border-2 border-[#00ff9d] text-[#00ff9d] font-medium rounded-lg hover:bg-[#00ff9d] hover:text-black transition-all duration-300 group focus:outline-none focus:ring-2 focus:ring-[#00ff9d] focus:ring-opacity-50">
-                <span class="mr-2">Saiba mais sobre mim</span>
-                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 transition-transform duration-300 transform group-aria-expanded:rotate-90" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
-                </svg>
-              </button>
-              <!-- Conteúdo que será mostrado ao clicar no botão -->
-              <div id="sobreContent" class="hidden mt-4">
-                <p class="text-gray-400 text-xl mb-6 text-justify"> Sou Analista de Suporte N2 no TRT1-RJ (Stefanini) e pós-graduando em Governança e Gestão de TI pelo SENAC São Paulo. Atuo na sustentação de infraestrutura crítica — redes, Active Directory, servidores Windows e SLA — e meu foco profissional é totalmente voltado para <span class="text-[#00ff9d]">IA</span>: concluí o AI-900 (Fundamentos de IA no Azure) e venho construindo base em <span class="text-[#00ff9d]">dados</span> e <span class="text-[#00ff9d]">nuvem</span> para aplicar esse aprendizado em projetos de IA, dados e automação. </p>
-              </div>
-            </div>
-            <!-- Frase de impacto com quebra de linha -->
-            <p class="text-xl text-gray-400 mb-6 italic"> "Uso tecnologia e IA para resolver problemas reais, com governança, qualidade e foco no usuário." </p>
-            <div class="flex flex-wrap items-center gap-4 mt-1">
-              <!-- LinkedIn -->
-              <a href="https://www.linkedin.com/in/matheus-brasil-8a0528203" target="_blank" rel="noopener noreferrer" class="w-10 h-10 bg-[#0077B5] rounded-full flex items-center justify-center hover:opacity-80 transition-opacity" aria-label="LinkedIn">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" class="w-6 h-6" alt="LinkedIn" />
-              </a>
-              <!-- GitHub -->
-              <a href="https://github.com/math4ez" target="_blank" rel="noopener noreferrer" class="w-10 h-10 bg-purple-500 rounded-full flex items-center justify-center hover:opacity-80 transition-opacity" aria-label="GitHub">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" class="w-6 h-6" alt="GitHub" />
-              </a>
-              <!-- Botão para baixar o CV -->
-              <a href="./Curriculo-Matheus-Brasil.pdf" download="Curriculo-Matheus-Brasil.pdf" class="flex items-center px-4 py-2 bg-transparent border-2 border-[#00ff9d] text-[#00ff9d] font-medium rounded-lg hover:bg-[#00ff9d] hover:text-black transition-all duration-300 group focus:outline-none focus:ring-2 focus:ring-[#00ff9d] focus:ring-opacity-50">
-                <i class="fas fa-download mr-2"></i> Baixar CV </a>
-            </div>
-          </div>
-        </div>
-      </section>
-      <!-- Scripts -->
-      <script>
-        document.addEventListener('DOMContentLoaded', function() {
-          // Botão Saiba Mais
-          document.getElementById('saibaMaisBtn').addEventListener('click', function() {
-            const content = document.getElementById('sobreContent');
-            content.classList.toggle('hidden');
-            const isExpanded = content.classList.contains('hidden') ? 'false' : 'true';
-            this.setAttribute('aria-expanded', isExpanded);
-          });
-          // Efeito typewriter
-          const phrases = ['Analista de Suporte N2', 'Governança de TI', 'Foco em IA'];
-          const element = document.getElementById('typewriter');
-          let phraseIndex = 0;
-          let charIndex = 0;
-          let isDeleting = false;
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Matheus Brasil — Suporte N2, IA e Governança de TI</title>
+  <meta name="description" content="Portfólio de Matheus Brasil, Analista de Suporte N2 no TRT1-RJ, com projetos de IA, automação, infraestrutura e governança de TI.">
+  <link rel="canonical" href="https://math4ez.github.io/Portfolio-PRINCIPAL/">
+  <meta property="og:title" content="Matheus Brasil — Suporte N2, IA e Governança de TI">
+  <meta property="og:description" content="Projetos de IA com demo, experiência em infraestrutura crítica e formação em Governança e Gestão de TI.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://math4ez.github.io/Portfolio-PRINCIPAL/">
+  <meta property="og:image" content="https://math4ez.github.io/Portfolio-PRINCIPAL/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Matheus Brasil — Suporte N2, IA e Governança de TI">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://math4ez.github.io/Portfolio-PRINCIPAL/og-image.png">
+  <meta name="theme-color" content="#101312">
+  <link rel="icon" type="image/png" href="./favicon.png">
+  <link rel="stylesheet" href="./style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Matheus Brasil",
+    "jobTitle": "Analista de Suporte N2",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Tribunal Regional do Trabalho da 1ª Região (TRT1-RJ) / Stefanini"
+    },
+    "url": "https://math4ez.github.io/Portfolio-PRINCIPAL/",
+    "email": "mailto:matheuslavrabrasil@gmail.com",
+    "sameAs": [
+      "https://www.linkedin.com/in/matheus-brasil-8a0528203/",
+      "https://github.com/math4ez"
+    ],
+    "knowsAbout": ["Suporte N2", "Infraestrutura de TI", "Governança de TI", "ITIL 4", "Inteligência Artificial", "Azure", "Active Directory", "Redes"],
+    "alumniOf": [
+      {"@type": "EducationalOrganization", "name": "UNISUAM"},
+      {"@type": "EducationalOrganization", "name": "UNIRIO"},
+      {"@type": "EducationalOrganization", "name": "Senac São Paulo"}
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
 
-          function typeWriter() {
-            const currentPhrase = phrases[phraseIndex];
-            if (isDeleting) {
-              element.textContent = currentPhrase.substring(0, charIndex - 1);
-              charIndex--;
-            } else {
-              element.textContent = currentPhrase.substring(0, charIndex + 1);
-              charIndex++;
-            }
-            let typeSpeed = 100;
-            if (isDeleting) typeSpeed /= 2;
-            if (!isDeleting && charIndex === currentPhrase.length) {
-              typeSpeed = 2000;
-              isDeleting = true;
-            } else if (isDeleting && charIndex === 0) {
-              isDeleting = false;
-              phraseIndex = (phraseIndex + 1) % phrases.length;
-            }
-            setTimeout(typeWriter, typeSpeed);
-          }
-          typeWriter();
-        });
-      </script>
-      <!-- COMPETÊNCIAS -->
-      <div class="min-h-screen flex items-center justify-center grid-bg">
-        <section id="skills" class="w-full max-w-6xl relative">
-          <div class="absolute inset-0 rounded-3xl filter blur-xl"></div>
-          <div class="relative">
-            <h2 class="text-2xl font-bold text-[#00ff9d] mb-4 neon-text"> Competências </h2>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-              <div>
-                <h3 class="text-2xl font-bold mb-6 flex items-center">
-                  <span class="text-[#00ff9d] mr-2 neon-text">+</span> Formação
-                </h3>
-                <div class="space-y-6">
-                  <div class="tech-card p-6 rounded-xl border border-gray-800 hover:border-[#00ff9d] transition-all">
-                    <div class="flex items-start justify-between">
-                      <h4 class="font-bold mb-2 text-xl"> Análise e Desenvolvimento de Sistemas </h4>
-                      <div class="px-3 py-1 bg-[#00ff9d]/10 rounded-full text-[#00ff9d] text-xs"> Concluído · 2025 </div>
-                    </div>
-                    <p class="text-[#00ff9d] text-sm mb-2">Unisuam</p>
-                    <p class="text-gray-400 text-sm text-justify"> Formado em ADS pela UNISUAM (2023–2025), com base em desenvolvimento de software (web/mobile), arquitetura de sistemas e banco de dados. </p>
-                  </div>
-                  <div class="tech-card p-6 rounded-xl border border-gray-800 hover:border-[#00ff9d] transition-all">
-                    <div class="flex items-start justify-between">
-                      <h4 class="font-bold mb-2 text-xl"> Pós-graduação em Governança e Gestão de TI </h4>
-                      <div class="px-3 py-1 bg-[#00ff9d]/10 rounded-full text-[#00ff9d] text-xs"> Conclusão em dez/2026 </div>
-                    </div>
-                    <p class="text-[#00ff9d] text-sm mb-2">SENAC São Paulo</p>
-                    <p class="text-gray-400 text-sm text-justify"> Pós-graduação com foco em gestão da qualidade e de processos de TI e gestão de fornecedores de tecnologia da informação. </p>
-                  </div>
-                  <div class="tech-card p-6 rounded-xl border border-gray-800 hover:border-[#00ff9d] transition-all">
-                    <div class="flex items-start justify-between">
-                      <h4 class="font-bold mb-2 text-lg">Desenvolvimento de banco de dados de SQL</h4>
-                      <div class="px-3 py-1 bg-[#00ff9d]/10 rounded-full text-[#00ff9d] text-xs"> Concluído </div>
-                    </div>
-                    <p class="text-[#00ff9d] text-sm mb-2"> Udemy</p>
-                    <p class="text-gray-400 text-sm text-justify"> Aprendizado prático sobre modelagem, criação e manipulação de bancos de dados relacionais utilizando SQL. O curso abrange conceitos como normalização, comandos DDL e DML, criação de consultas eficientes, subconsultas, entre outros fundamentos essenciais para o desenvolvimento e administração de bancos de dados." </p>
-                  </div>
-                </div>
-              </div>
-              <div>
-                <h3 class="text-2xl font-bold mb-6 flex items-center">
-                  <span class="text-[#00ff9d] mr-2 neon-text">+</span> Experiências
-                </h3>
-                <div class="space-y-12">
-                  <div class="experience-item fade-in">
-                    <h3 class="text-xl font-bold mb-2">Analista de Suporte N2</h3>
-                    <p class="text-[#00ff9d] mb-4">TRT1-RJ · Stefanini — 2025 até o presente</p>
-                    <p class="text-gray-400 text-justify"> Sustentação da infraestrutura de TI de um ambiente crítico: alta disponibilidade dos serviços, diagnóstico de rede (TCP/IP, DNS, DHCP, IPv4), administração de Active Directory e GPOs, servidores e estações Windows, com cumprimento rigoroso de SLA e foco na experiência do usuário. </p>
-                    <div class="flex gap-2 mt-4">
-                      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" class="w-6 h-6 tech-icon" alt="Python" />
-                      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" class="w-6 h-6 tech-icon" alt="MySQL" />
-                      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" class="w-6 h-6 tech-icon" alt="Git" />
-                    </div>
-                  </div>
-                  <div class="experience-item fade-in">
-                    <h3 class="text-xl font-bold mb-2">Professor</h3>
-                    <p class="text-[#00ff9d] mb-4">Escola Música&amp;Cia / Santo Agostinho – Leblon — 2023 a 2025</p>
-                    <p class="text-gray-400 text-justify"> Aulas para diferentes perfis de alunos, desenvolvendo comunicação, didática e gestão de pessoas. </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <section id="certifications" class="mt-20 mb-20">
-              <h2 class="text-2xl font-bold text-[#00ff9d] mb-2">CERTIFICAÇÕES</h2>
-              <p class="text-xl mb-10 text-gray-400">Cursos e certificações concluídos.</p>
-              <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <div class="tech-card p-6 rounded-xl border border-gray-800 hover:border-[#00ff9d] transition-all">
-                  <div class="flex items-start justify-between">
-                    <h4 class="font-bold mb-2 text-xl"> AI-900 — Fundamentos de IA no Azure </h4>
-                    <div class="px-3 py-1 bg-[#00ff9d]/10 rounded-full text-[#00ff9d] text-xs"> Concluído </div>
-                  </div>
-                  <p class="text-[#00ff9d] text-sm mb-2">Fundação Bradesco · dez/2026 · 16h</p>
-                  <p class="text-gray-400 text-sm text-justify"> Fundamentos de inteligência artificial e machine learning no Microsoft Azure. </p>
-                </div>
-                <div class="tech-card p-6 rounded-xl border border-gray-800 hover:border-[#00ff9d] transition-all">
-                  <div class="flex items-start justify-between">
-                    <h4 class="font-bold mb-2 text-xl"> Torne-se Especialista em Microsoft 365 </h4>
-                    <div class="px-3 py-1 bg-[#00ff9d]/10 rounded-full text-[#00ff9d] text-xs"> Concluído </div>
-                  </div>
-                  <p class="text-[#00ff9d] text-sm mb-2">LinkedIn Learning · dez/2026 · 19h</p>
-                  <p class="text-gray-400 text-sm text-justify"> Trilha de aprendizagem para uso avançado do Microsoft 365 e do Office 365. </p>
-                </div>
-                <div class="tech-card p-6 rounded-xl border border-gray-800 hover:border-[#00ff9d] transition-all">
-                  <div class="flex items-start justify-between">
-                    <h4 class="font-bold mb-2 text-xl"> ITIL 4 e os Fundamentos da Gestão de Serviços de TI </h4>
-                    <div class="px-3 py-1 bg-[#00ff9d]/10 rounded-full text-[#00ff9d] text-xs"> Concluído </div>
-                  </div>
-                  <p class="text-[#00ff9d] text-sm mb-2">Udemy · ago/2025</p>
-                  <p class="text-gray-400 text-sm text-justify"> Fundamentos da gestão de serviços de TI (ITSM) com as práticas do ITIL 4. </p>
-                </div>
-                <div class="tech-card p-6 rounded-xl border border-gray-800 hover:border-[#00ff9d] transition-all">
-                  <div class="flex items-start justify-between">
-                    <h4 class="font-bold mb-2 text-xl"> Excel com Inteligência Artificial </h4>
-                    <div class="px-3 py-1 bg-[#00ff9d]/10 rounded-full text-[#00ff9d] text-xs"> Concluído </div>
-                  </div>
-                  <p class="text-[#00ff9d] text-sm mb-2">DIO / Santander · jun/2025</p>
-                  <p class="text-gray-400 text-sm text-justify"> Análise de dados em Excel com recursos de inteligência artificial. </p>
-                </div>
-              </div>
-            </section>
-            <section id="technology" class="mt-20 mb-20">
-              <h2 class="text-2xl font-bold text-[#00ff9d] mb-2">TECNOLOGIAS</h2>
-              <p class="text-xl mb-10 text-gray-400">Tecnologias nas quais atuo.</p>
-              <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                <div class="tech-card p-6 rounded-lg fade-in">
-                  <h4 class="text-lg font-bold mb-4 flex items-center gap-2">
-                    <span class="text-[#00ff9d]">+</span> Ferramentas
-                  </h4>
-                  <div class="space-y-2">
-                    <div class="flex items-center gap-2">
-                      <div class="w-2 h-2 bg-[#00ff9d] rounded-full"></div>
-                      <span>VS Code</span>
-                    </div>
-                    <div class="flex items-center gap-2">
-                      <div class="w-2 h-2 bg-[#00ff9d] rounded-full"></div>
-                      <span>Git e Git Hub</span>
-                    </div>
-                    <div class="flex items-center gap-2">
-                      <div class="w-2 h-2 bg-[#00ff9d] rounded-full"></div>
-                      <span>Code Pen</span>
-                    </div>
-                    <div class="flex items-center gap-2">
-                      <div class="w-2 h-2 bg-[#00ff9d] rounded-full"></div>
-                      <span>Figma</span>
-                    </div>
-                  </div>
-                </div>
-                <div class="tech-card p-6 rounded-lg fade-in">
-                  <h4 class="text-lg font-bold mb-4 flex items-center gap-2">
-                    <span class="text-[#00ff9d]">+</span> Framework
-                  </h4>
-                  <div class="space-y-2">
-                    <div class="flex items-center gap-2">
-                      <div class="w-2 h-2 bg-[#00ff9d] rounded-full"></div>
-                      <span>ITIL 4 e Governança de TI</span>
-                    </div>
-                    <div class="flex items-center gap-2">
-                      <div class="w-2 h-2 bg-[#00ff9d] rounded-full"></div>
-                      <span>Scrum e Kanban</span>
-                    </div>
-                    <div class="flex items-center gap-2">
-                      <div class="w-2 h-2 bg-[#00ff9d] rounded-full"></div>
-                      <span>Azure e Fundamentos de IA</span>
-                    </div>
-                    <div class="flex items-center gap-2">
-                      <div class="w-2 h-2 bg-[#00ff9d] rounded-full"></div>
-                      <span>Active Directory e Windows Server</span>
-                    </div>
-                  </div>
-                </div>
-                <div class="tech-card p-6 rounded-lg fade-in">
-                  <h4 class="text-lg font-bold mb-4 flex items-center gap-2">
-                    <span class="text-[#00ff9d]">+</span> Linguagens
-                  </h4>
-                  <div class="space-y-2">
-                    <div class="flex items-center gap-2">
-                      <div class="w-2 h-2 bg-[#00ff9d] rounded-full"></div>
-                      <span>JavaScript</span>
-                    </div>
-                    <div class="flex items-center gap-2">
-                      <div class="w-2 h-2 bg-[#00ff9d] rounded-full"></div>
-                      <span>HTML/CSS</span>
-                    </div>
-                    <div class="flex items-center gap-2">
-                      <div class="w-2 h-2 bg-[#00ff9d] rounded-full"></div>
-                      <span>UI/UX Design</span>
-                    </div>
-                    <div class="flex items-center gap-2">
-                      <div class="w-2 h-2 bg-[#00ff9d] rounded-full"></div>
-                      <span>Python</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </section>
-          </div>
-        </section>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#inicio" aria-label="Matheus Brasil — início">
+        <span>Matheus Brasil</span>
+        <small>Suporte N2 · IA · Governança</small>
+      </a>
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a href="#portfolio">Projetos</a>
+        <a href="#portfolio" data-filter-link="ia">IA</a>
+        <a href="#experiencia">Experiência</a>
+        <a href="#competencias">Competências</a>
+        <a href="#formacao">Formação</a>
+        <a href="#contact">Contato</a>
+      </nav>
+      <a class="nav-cv" href="./Curriculo-Matheus-Brasil.pdf" download="Curriculo-Matheus-Brasil.pdf">Baixar CV</a>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero container" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Analista de Suporte N2 · TRT1-RJ</p>
+        <h1 id="hero-title">Matheus Brasil</h1>
+        <p class="hero-role">Infraestrutura, governança de TI e IA aplicada a problemas reais.</p>
+        <p class="hero-text">Atuo com redes, Active Directory, Windows Server e SLA em ambiente crítico. Também construo projetos de IA e automação com Python, dados e demos que podem ser testadas.</p>
+
+        <div class="hero-actions">
+          <a class="button button-primary" href="#portfolio" data-filter-link="ia">Ver projetos de IA</a>
+          <a class="button button-secondary" href="./Curriculo-Matheus-Brasil.pdf" download="Curriculo-Matheus-Brasil.pdf">Baixar CV</a>
+        </div>
+
+        <details class="about-more">
+          <summary>Saiba mais sobre mim</summary>
+          <p>Sou pós-graduando em Governança e Gestão de TI pelo Senac São Paulo e formado em Análise e Desenvolvimento de Sistemas pela UNISUAM. Concluí o curso AI-900 — Fundamentos de IA no Azure e venho aplicando esse aprendizado em projetos de classificação de texto, automação e apoio à operação de suporte.</p>
+        </details>
+
+        <ul class="proof-list" aria-label="Resumo profissional">
+          <li><strong>2</strong><span>projetos de IA com demo</span></li>
+          <li><strong>TRT1-RJ</strong><span>suporte N2 via Stefanini</span></li>
+          <li><strong>Senac</strong><span>pós em Governança e Gestão de TI</span></li>
+        </ul>
       </div>
-            <!-- Skills Section - Modern Design -->
-            <section id="technical-skills" class="skills section bg-gradient-dark">
-              <div class="container">
-                <div class="section-header text-center">
-                  <h2 class="text-2xl font-bold text-[#00ff9d] mb-2">COMPETÊNCIAS TÉCNICAS</h2>
-                  <div class="section-divider divider-accent"></div>
-                  <p class="section-description text-light opacity-75"> Competências agrupadas por área de atuação. </p>
-                </div>
-                <div class="skills-grid">
-                  <!-- Infraestrutura e Suporte -->
-                  <div class="skill-category card-hover">
-                    <div class="category-header">
-                      <div class="icon-box bg-primary">
-                        <i class="fas fa-server"></i>
-                      </div>
-                      <h3 class="text-light">Infraestrutura e Suporte</h3>
-                    </div>
-                    <div class="flex flex-wrap gap-2 mt-4">
-                      <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">Suporte N2</span>
-                      <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">Active Directory</span>
-                      <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">Redes (TCP/IP, DNS, DHCP)</span>
-                      <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">Windows Server</span>
-                      <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">SLA/ITSM</span>
-                      <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">VMware</span>
-                      <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">Docker</span>
-                    </div>
-                  </div>
-                  <!-- IA e Dados -->
-                  <div class="skill-category card-hover">
-                    <div class="category-header">
-                      <div class="icon-box bg-accent">
-                        <i class="fas fa-brain"></i>
-                      </div>
-                      <h3 class="text-light">IA e Dados</h3>
-                    </div>
-                    <div class="flex flex-wrap gap-2 mt-4">
-                      <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">Fundamentos de IA</span>
-                      <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">Azure</span>
-                      <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">Python</span>
-                      <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">SQL</span>
-                      <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">MySQL</span>
-                      <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">Excel (Análise de Dados)</span>
-                    </div>
-                  </div>
-                  <!-- Governança e Gestão -->
-                  <div class="skill-category card-hover">
-                    <div class="category-header">
-                      <div class="icon-box bg-secondary">
-                        <i class="fas fa-shield-alt"></i>
-                      </div>
-                      <h3 class="text-light">Governança e Gestão</h3>
-                    </div>
-                    <div class="flex flex-wrap gap-2 mt-4">
-                      <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">Governança de TI</span>
-                      <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">ITIL 4</span>
-                      <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">Gestão de Processos de TI</span>
-                      <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">Scrum</span>
-                      <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">Kanban</span>
-                      <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">MS Project</span>
-                    </div>
-                  </div>
-                  <!-- Desenvolvimento -->
-                  <div class="skill-category card-hover">
-                    <div class="category-header">
-                      <div class="icon-box bg-accent">
-                        <i class="fas fa-code"></i>
-                      </div>
-                      <h3 class="text-light">Desenvolvimento</h3>
-                    </div>
-                    <div class="flex flex-wrap gap-2 mt-4">
-                      <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">JavaScript</span>
-                      <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">TypeScript</span>
-                      <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">HTML5</span>
-                      <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">CSS</span>
-                      <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">Java</span>
-                      <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">PHP</span>
-                      <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">Git/GitHub</span>
-                    </div>
-                  </div>
-                </div>
-                <div class="text-center mt-5">
-                  <a href="https://github.com/math4ez?tab=repositories" target="_blank" class="btn btn-outline-accent"> Ver todos os projetos no GitHub <i class="fas fa-arrow-right ml-2"></i>
-                  </a>
-                </div>
-              </div>
-            </section>
-            <section id="portfolio" class="mb-32">
-              <div class="container mx-auto">
-                <h2 class="text-2xl font-bold text-[#00ff9d] mb-2">PORTFÓLIO</h2>
-                <p class="text-xl mb-8 text-gray-400">Explore meus projetos</p>
-                <!-- Filtros por categoria -->
-                <div class="flex flex-wrap gap-3 mb-12">
-                  <button class="portfolio-filter active px-4 py-2 rounded-full bg-[#00ff9d] text-black font-medium transition-all" data-filter="all">Todos</button>
-                  <button class="portfolio-filter px-4 py-2 rounded-full bg-[#222222] hover:bg-[#333333] font-medium transition-all" data-filter="ia">IA</button>
-                  <button class="portfolio-filter px-4 py-2 rounded-full bg-[#222222] hover:bg-[#333333] font-medium transition-all" data-filter="web">Web</button>
-                  <button class="portfolio-filter px-4 py-2 rounded-full bg-[#222222] hover:bg-[#333333] font-medium transition-all" data-filter="mobile">Mobile</button>
-                  <button class="portfolio-filter px-4 py-2 rounded-full bg-[#222222] hover:bg-[#333333] font-medium transition-all" data-filter="games">Jogos</button>
-                  <button class="portfolio-filter px-4 py-2 rounded-full bg-[#222222] hover:bg-[#333333] font-medium transition-all" data-filter="design">Design</button>
-                </div>
-                <!-- Grid de projetos -->
-                <!-- Projetos em destaque -->
-                <div id="destaquesSection">
-                  <h3 class="text-xl font-bold text-white mb-2">Projetos em destaque</h3>
-                  <p class="text-gray-400 mb-8">Ferramentas e sites com uso real — os projetos mais completos.</p>
-                  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 portfolio-grid">
-<!-- Destaque IA -->
-                  <div class="portfolio-item ia" data-category="ia">
-                    <div class="portfolio-card rounded-xl overflow-hidden h-full flex flex-col border border-gray-800 hover:border-[#00ff9d] transition-all duration-300">
-                      <div class="relative overflow-hidden">
-                        <div class="w-full h-48 bg-[#161616] p-6 flex flex-col items-center justify-center">
-                          <i class="fas fa-shield-alt text-[#00ff9d] text-6xl mb-4"></i>
-                          <span class="text-gray-200 font-bold text-lg text-center">Detector de Phishing</span>
-                          <span class="text-gray-400 text-sm mt-1">TF-IDF + Regressão Logística</span>
-                        </div>
-                      </div>
-                      <div class="p-6 flex-grow flex flex-col">
-                        <div class="flex-grow">
-                          <h3 class="text-xl font-bold mb-2">Detector de Phishing em E-mails</h3>
-                          <p class="text-gray-400 mb-4">Classifica e-mails como phishing ou legítimo com IA e mostra os sinais de alerta encontrados — urgência, link suspeito e pedido de dados. Treinado com 110 e-mails em português, com demo ao vivo para testar na hora.</p>
-                          <div class="flex flex-wrap gap-2 mb-4">
-                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">Python</span>
-                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">scikit-learn</span>
-                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">TF-IDF</span>
-                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">Streamlit</span>
-                          </div>
-                        </div>
-                        <div class="flex justify-between items-center">
-                          <div class="flex gap-4">
-                            <a href="https://math4ez.github.io/Portfolio-PRINCIPAL/detector-phishing/" target="_blank" class="text-sm text-[#00ff9d] hover:underline">Ver demo ao vivo</a>
-                            <a href="https://github.com/math4ez/detector-phishing-email" target="_blank" class="text-sm text-[#00ff9d] hover:underline">Ver código</a>
-                          </div>
-                          <a href="https://github.com/math4ez/detector-phishing-email" target="_blank" class="github-icon w-8 h-8 bg-purple-500 rounded-full flex items-center justify-center hover:opacity-80 transition-opacity">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" class="w-5 h-5" alt="GitHub" />
-                          </a>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-<!-- Destaque IA 2 -->
-                  <div class="portfolio-item ia" data-category="ia">
-                    <div class="portfolio-card rounded-xl overflow-hidden h-full flex flex-col border border-gray-800 hover:border-[#00ff9d] transition-all duration-300">
-                      <div class="relative overflow-hidden">
-                        <div class="w-full h-48 bg-[#161616] p-6 flex flex-col items-center justify-center">
-                          <i class="fas fa-ticket-alt text-[#00ff9d] text-6xl mb-4"></i>
-                          <span class="text-gray-200 font-bold text-lg text-center">Triagem de Chamados</span>
-                          <span class="text-gray-400 text-sm mt-1">TF-IDF + Regressão Logística</span>
-                        </div>
-                      </div>
-                      <div class="p-6 flex-grow flex flex-col">
-                        <div class="flex-grow">
-                          <h3 class="text-xl font-bold mb-2">Triagem Inteligente de Chamados de Suporte</h3>
-                          <p class="text-gray-400 mb-4">Classifica chamados de suporte em categoria e prioridade com IA, sugere a primeira resposta e indica a meta de SLA. Treinado com 100 chamados em português, com demo ao vivo para testar na hora.</p>
-                          <div class="flex flex-wrap gap-2 mb-4">
-                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">Python</span>
-                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">scikit-learn</span>
-                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">TF-IDF</span>
-                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">Streamlit</span>
-                          </div>
-                        </div>
-                        <div class="flex justify-between items-center">
-                          <div class="flex gap-4">
-                            <a href="https://math4ez.github.io/Portfolio-PRINCIPAL/triagem-ia/" target="_blank" class="text-sm text-[#00ff9d] hover:underline">Ver demo ao vivo</a>
-                            <a href="https://github.com/math4ez/triagem-ia-chamados-suporte" target="_blank" class="text-sm text-[#00ff9d] hover:underline">Ver código</a>
-                          </div>
-                          <a href="https://github.com/math4ez/triagem-ia-chamados-suporte" target="_blank" class="github-icon w-8 h-8 bg-purple-500 rounded-full flex items-center justify-center hover:opacity-80 transition-opacity">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" class="w-5 h-5" alt="GitHub" />
-                          </a>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-<!-- Destaque 1 - web -->
-                  <div class="portfolio-item web" data-category="web">
-                    <div class="portfolio-card rounded-xl overflow-hidden h-full flex flex-col border border-gray-800 hover:border-[#00ff9d] transition-all duration-300">
-                      <div class="relative overflow-hidden">
-                        <div class="w-full h-48 bg-[#161616] p-4 flex flex-col">
-                          <div class="flex items-center gap-2 mb-3">
-                            <span class="w-2.5 h-2.5 rounded-full bg-[#ff5f57]"></span>
-                            <span class="w-2.5 h-2.5 rounded-full bg-[#febc2e]"></span>
-                            <span class="w-2.5 h-2.5 rounded-full bg-[#28c840]"></span>
-                            <span class="ml-2 text-xs text-gray-400">Organizador de IR — 2025</span>
-                          </div>
-                          <div class="space-y-2 text-xs">
-                            <div class="flex items-center gap-2 bg-[#1f1f1f] rounded-lg px-3 py-2">
-                              <i class="fas fa-check-circle text-[#00ff9d]"></i>
-                              <span class="text-gray-200">Informe de rendimentos</span>
-                              <span class="ml-auto text-[#00ff9d]">OK</span>
-                            </div>
-                            <div class="flex items-center gap-2 bg-[#1f1f1f] rounded-lg px-3 py-2">
-                              <i class="fas fa-check-circle text-[#00ff9d]"></i>
-                              <span class="text-gray-200">Despesas médicas</span>
-                              <span class="ml-auto text-[#00ff9d]">OK</span>
-                            </div>
-                            <div class="flex items-center gap-2 bg-[#1f1f1f] rounded-lg px-3 py-2">
-                              <i class="far fa-circle text-gray-500"></i>
-                              <span class="text-gray-400">Comprovante de previdência</span>
-                              <span class="ml-auto text-gray-500">falta</span>
-                            </div>
-                          </div>
-                          <div class="mt-3">
-                            <div class="flex justify-between text-[11px] text-gray-400 mb-1"><span>Documentos reunidos</span><span>2 de 3</span></div>
-                            <div class="h-1.5 bg-[#2a2a2a] rounded-full overflow-hidden"><div class="h-full w-2/3 bg-[#00ff9d] rounded-full"></div></div>
-                          </div>
-                        </div>
-                      </div>
-                      <div class="p-6 flex-grow flex flex-col">
-                        <div class="flex-grow">
-                          <h3 class="text-xl font-bold mb-2">Organizador de Declaração de IR</h3>
-                          <p class="text-gray-400 mb-4">Organiza a coleta de documentos da declaração anual de IR — informes de rendimentos, despesas médicas e previdência — com checklist e progresso, para nada ficar faltando na hora de declarar.</p>
-                        </div>
-                        <div class="flex justify-between items-center">
-                          <a href="https://github.com/math4ez/Organizador-de-Declaracao-de-Imposto-de-Renda" target="_blank" class="text-sm text-[#00ff9d] hover:underline">Ver projeto</a>
-                          <a href="https://github.com/math4ez/Organizador-de-Declaracao-de-Imposto-de-Renda" target="_blank" class="github-icon w-8 h-8 bg-purple-500 rounded-full flex items-center justify-center hover:opacity-80 transition-opacity">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" class="w-5 h-5" alt="GitHub" />
-                          </a>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-<!-- Destaque 2 - mobile -->
-                  <div class="portfolio-item mobile" data-category="mobile">
-                    <div class="portfolio-card rounded-xl overflow-hidden h-full flex flex-col border border-gray-800 hover:border-[#00ff9d] transition-all duration-300">
-                      <div class="relative overflow-hidden">
-                        <img src="https://i.postimg.cc/fLn6ykry/ifoot.jpg" alt="App Ifoot" class="w-full h-48 object-cover transition-transform duration-500 hover:scale-110" />
-                        <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-0 hover:opacity-80 transition-opacity duration-300 flex items-end p-4">
-                          <div class="flex gap-2">
-                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">Ionic</span>
-                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">Firebase</span>
-                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">Angular</span>
-                          </div>
-                        </div>
-                      </div>
-                      <div class="p-6 flex-grow flex flex-col">
-                        <div class="flex-grow">
-                          <h3 class="text-xl font-bold mb-2">Ifoot</h3>
-                          <p class="text-gray-400 mb-4">App mobile Android de fast food: cardápio, pedido e delivery em um layout simples e direto. Feito com Ionic + Angular e Firebase.</p>
-                        </div>
-                        <div class="flex justify-between items-center">
-                          <a href="https://github.com/math4ez/ifoot" target="_blank" class="text-sm text-[#00ff9d] hover:underline">Ver código</a>
-                          <a href="https://github.com/math4ez/ifoot" target="_blank" class="github-icon w-8 h-8 bg-purple-500 rounded-full flex items-center justify-center hover:opacity-80 transition-opacity">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" class="w-5 h-5" alt="GitHub" />
-                          </a>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-<!-- Destaque 3 - games -->
-                  <div class="portfolio-item games" data-category="games">
-                    <div class="portfolio-card rounded-xl overflow-hidden h-full flex flex-col border border-gray-800 hover:border-[#00ff9d] transition-all duration-300">
-                      <div class="relative overflow-hidden">
-                        <img src="https://i.postimg.cc/vBhYGnt7/Captura-de-tela-2025-04-13-212412.png" alt="RPG 3D" class="w-full h-48 object-cover transition-transform duration-500 hover:scale-110" />
-                        <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-0 hover:opacity-80 transition-opacity duration-300 flex items-end p-4">
-                          <div class="flex gap-2">
-                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">HTML</span>
-                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">CSS</span>
-                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">JavaScript</span>
-                          </div>
-                        </div>
-                      </div>
-                      <div class="p-6 flex-grow flex flex-col">
-                        <div class="flex-grow">
-                          <h3 class="text-xl font-bold mb-2">Quiz</h3>
-                          <p class="text-gray-400 mb-4">Quiz interativo em HTML, CSS e JavaScript, com perguntas e respostas, animações em CSS e fundo com partículas.</p>
-                        </div>
-                        <div class="flex justify-between items-center">
-                          <a href="https://math4ez.github.io/quiz/" target="_blank" class="text-sm text-[#00ff9d] hover:underline">Ver projeto</a>
-                          <a href="https://github.com/math4ez/quiz" target="_blank" class="github-icon w-8 h-8 bg-purple-500 rounded-full flex items-center justify-center hover:opacity-80 transition-opacity">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" class="w-5 h-5" alt="GitHub" />
-                          </a>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-<!-- Destaque 4 - web -->
-                  <div class="portfolio-item web" data-category="web">
-                    <div class="portfolio-card rounded-xl overflow-hidden h-full flex flex-col border border-gray-800 hover:border-[#00ff9d] transition-all duration-300">
-                      <div class="relative overflow-hidden">
-                        <img src="https://i.postimg.cc/GtbyrpM0/Captura-de-tela-2025-04-13-222757.png" alt="Blitz Café" class="w-full h-48 object-cover transition-transform duration-500 hover:scale-110" />
-                        <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-0 hover:opacity-80 transition-opacity duration-300 flex items-end p-4">
-                          <div class="flex gap-2">
-                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">HTML</span>
-                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">CSS</span>
-                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">JavaScript</span>
-                          </div>
-                        </div>
-                      </div>
-                      <div class="p-6 flex-grow flex flex-col">
-                        <div class="flex-grow">
-                          <h3 class="text-xl font-bold mb-2">Tecnologia para 3°idade</h3>
-                          <p class="text-gray-400 mb-4">Site de inclusão digital para a terceira idade: explica tecnologia com linguagem simples e guia os primeiros passos no mundo digital. Feito em HTML, CSS e JavaScript.</p>
-                        </div>
-                        <div class="flex justify-between items-center">
-                          <a href="https://math4ez.github.io/Projeto-3-idade/" target="_blank" class="text-sm text-[#00ff9d] hover:underline">Ver projeto</a>
-                          <a href="https://github.com/math4ez/Projeto-3-idade" target="_blank" class="github-icon w-8 h-8 bg-purple-500 rounded-full flex items-center justify-center hover:opacity-80 transition-opacity">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" class="w-5 h-5" alt="GitHub" />
-                          </a>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-<!-- Destaque 5 - design -->
-                  <div class="portfolio-item design" data-category="design">
-                    <div class="portfolio-card rounded-xl overflow-hidden h-full flex flex-col border border-gray-800 hover:border-[#00ff9d] transition-all duration-300">
-                      <div class="relative overflow-hidden">
-                        <img src="https://i.postimg.cc/VLHHJvJ1/Captura-de-tela-2025-04-14-010152.png" alt="UI/UX Design" class="w-full h-48 object-cover transition-transform duration-500 hover:scale-110" />
-                        <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-0 hover:opacity-80 transition-opacity duration-300 flex items-end p-4">
-                          <div class="flex gap-2">
-                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">HTML</span>
-                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">CSS</span>
-                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">JavaScript</span>
-                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">UI/UX</span>
-                          </div>
-                        </div>
-                      </div>
-                      <div class="p-6 flex-grow flex flex-col">
-                        <div class="flex-grow">
-                          <h3 class="text-xl font-bold mb-2">Sistema de Moedas</h3>
-                          <p class="text-gray-400 mb-4">Conversor de moedas com interface simples e direta: digite o valor, escolha as moedas e veja a conversão na hora.</p>
-                        </div>
-                        <div class="flex justify-between items-center">
-                          <a href="https://math4ez.github.io/conversor-de-moedas/dist/" target="_blank" class="text-sm text-[#00ff9d] hover:underline">Ver projeto</a>
-                          <a href="https://github.com/math4ez/conversor-de-moedas" target="_blank" class="github-icon w-8 h-8 bg-purple-500 rounded-full flex items-center justify-center hover:opacity-80 transition-opacity">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" class="w-5 h-5" alt="GitHub" />
-                          </a>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-<!-- Destaque 6 - web -->
-                  <div class="portfolio-item web" data-category="web">
-                    <div class="portfolio-card rounded-xl overflow-hidden h-full flex flex-col border border-gray-800 hover:border-[#00ff9d] transition-all duration-300">
-                      <div class="relative overflow-hidden">
-                        <img src="https://i.postimg.cc/sXvf005F/Captura-de-tela-2025-04-13-234257.png" alt="Portfolio React" class="w-full h-48 object-cover transition-transform duration-500 hover:scale-110" />
-                        <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-0 hover:opacity-80 transition-opacity duration-300 flex items-end p-4">
-                          <div class="flex gap-2">
-                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">HTML</span>
-                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">CSS</span>
-                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">JavaScript</span>
-                          </div>
-                        </div>
-                      </div>
-                      <div class="p-6 flex-grow flex flex-col">
-                        <div class="flex-grow">
-                          <h3 class="text-xl font-bold mb-2">Pomodoro</h3>
-                          <p class="text-gray-400 mb-4">Timer Pomodoro para gerenciar tempo e foco: ciclos de trabalho e pausa com contagem visual, para manter a concentração em tarefas longas.</p>
-                        </div>
-                        <div class="flex justify-between items-center">
-                          <a href="https://math4ez.github.io/Pomodoro/" target="_blank" class="text-sm text-[#00ff9d] hover:underline">Ver projeto</a>
-                          <a href="https://github.com/math4ez/Pomodoro" target="_blank" class="github-icon w-8 h-8 bg-purple-500 rounded-full flex items-center justify-center hover:opacity-80 transition-opacity">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" class="w-5 h-5" alt="GitHub" />
-                          </a>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                  </div>
-                </div>
-                <!-- Jogos e experimentos -->
-                <div id="jogosSection" class="mt-16">
-                  <h3 class="text-xl font-bold text-white mb-2">Jogos e experimentos</h3>
-                  <p class="text-gray-400 mb-8">Jogos e experimentos feitos para praticar lógica, front-end e criatividade.</p>
-                  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 portfolio-grid">
-<!-- Jogo 1 - games -->
-                  <div class="portfolio-item games" data-category="games">
-                    <div class="portfolio-card rounded-xl overflow-hidden h-full flex flex-col border border-gray-800 hover:border-[#00ff9d] transition-all duration-300">
-                      <div class="relative overflow-hidden">
-                        <img src="https://i.postimg.cc/Y9mvxLX7/Captura-de-tela-2025-04-13-201505.png" alt="Jogo VR" class="w-full h-48 object-cover transition-transform duration-500 hover:scale-110" />
-                        <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-0 hover:opacity-80 transition-opacity duration-300 flex items-end p-4">
-                          <div class="flex gap-2">
-                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">HTML</span>
-                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">CSS</span>
-                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">JavaScript</span>
-                          </div>
-                        </div>
-                      </div>
-                      <div class="p-6 flex-grow flex flex-col">
-                        <div class="flex-grow">
-                          <h3 class="text-xl font-bold mb-2">Jogo da memória</h3>
-                          <p class="text-gray-400 mb-4">Jogo da memória para treinar os símbolos do JavaScript: vire as cartas, encontre os pares e fixe a sintaxe brincando.</p>
-                        </div>
-                        <div class="flex justify-between items-center">
-                          <a href="https://math4ez.github.io/jogo-memoria/" target="_blank" class="text-sm text-[#00ff9d] hover:underline">Ver Projeto</a>
-                          <a href="https://github.com/math4ez/jogo-memoria" target="_blank" class="github-icon w-8 h-8 bg-purple-500 rounded-full flex items-center justify-center hover:opacity-80 transition-opacity">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" class="w-5 h-5" alt="GitHub" />
-                          </a>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-<!-- Jogo 2 - games -->
-                  <div class="portfolio-item games" data-category="games">
-                    <div class="portfolio-card rounded-xl overflow-hidden h-full flex flex-col border border-gray-800 hover:border-[#00ff9d] transition-all duration-300">
-                      <div class="relative overflow-hidden">
-                        <img src="https://i.postimg.cc/YSj75xrQ/Captura-de-tela-2025-04-13-215510.png" alt="Jogo Mobile" class="w-full h-48 object-cover transition-transform duration-500 hover:scale-110" />
-                        <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-0 hover:opacity-80 transition-opacity duration-300 flex items-end p-4">
-                          <div class="flex gap-2">
-                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">HTML</span>
-                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">CSS</span>
-                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">JavaScript</span>
-                          </div>
-                        </div>
-                      </div>
-                      <div class="p-6 flex-grow flex flex-col">
-                        <div class="flex-grow">
-                          <h3 class="text-xl font-bold mb-2">Anime Fight</h3>
-                          <p class="text-gray-400 mb-4">Jogo de luta inspirado em anime, com combate por cartas e animações em CSS. Feito em HTML, CSS e JavaScript.</p>
-                        </div>
-                        <div class="flex justify-between items-center">
-                          <a href="https://math4ez.github.io/anime-fight/" target="_blank" class="text-sm text-[#00ff9d] hover:underline">Ver projeto</a>
-                          <a href="https://github.com/math4ez/anime-fight/tree/main" target="_blank" class="github-icon w-8 h-8 bg-purple-500 rounded-full flex items-center justify-center hover:opacity-80 transition-opacity">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" class="w-5 h-5" alt="GitHub" />
-                          </a>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-<!-- Jogo 3 - games -->
-                  <div class="portfolio-item games" data-category="games">
-                    <div class="portfolio-card rounded-xl overflow-hidden h-full flex flex-col border border-gray-800 hover:border-[#00ff9d] transition-all duration-300">
-                      <div class="relative overflow-hidden">
-                        <img src="https://i.postimg.cc/HxxrPMKN/Captura-de-tela-2025-04-13-215700.png" alt="Jogo Multiplayer" class="w-full h-48 object-cover transition-transform duration-500 hover:scale-110" />
-                        <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-0 hover:opacity-80 transition-opacity duration-300 flex items-end p-4">
-                          <div class="flex gap-2">
-                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">HTML</span>
-                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">CSS</span>
-                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">JavaScript</span>
-                          </div>
-                        </div>
-                      </div>
-                      <div class="p-6 flex-grow flex flex-col">
-                        <div class="flex-grow">
-                          <h3 class="text-xl font-bold mb-2">Desafio Kakegurui</h3>
-                          <p class="text-gray-400 mb-4">Jokenpô estilizado no tema de Kakegurui: pedra, papel e tesoura contra a CPU, com placar e visual do anime.</p>
-                        </div>
-                        <div class="flex justify-between items-center">
-                          <a href="https://math4ez.github.io/desafio-kakegurui/src/" target="_blank" class="text-sm text-[#00ff9d] hover:underline">Ver projeto</a>
-                          <a href="https://github.com/math4ez/desafio-kakegurui" target="_blank" class="github-icon w-8 h-8 bg-purple-500 rounded-full flex items-center justify-center hover:opacity-80 transition-opacity">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" class="w-5 h-5" alt="GitHub" />
-                          </a>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-<!-- Jogo 4 - games -->
-                  <div class="portfolio-item games" data-category="games">
-                    <div class="portfolio-card rounded-xl overflow-hidden h-full flex flex-col border border-gray-800 hover:border-[#00ff9d] transition-all duration-300">
-                      <div class="relative overflow-hidden">
-                        <img src="https://i.postimg.cc/wx5hy5zX/Captura-de-tela-2025-04-13-220058.png" alt="Simulador" class="w-full h-48 object-cover transition-transform duration-500 hover:scale-110" />
-                        <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-0 hover:opacity-80 transition-opacity duration-300 flex items-end p-4">
-                          <div class="flex gap-2">
-                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">HTML</span>
-                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">CSS</span>
-                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">JavaScript</span>
-                          </div>
-                        </div>
-                      </div>
-                      <div class="p-6 flex-grow flex flex-col">
-                        <div class="flex-grow">
-                          <h3 class="text-xl font-bold mb-2">Portal Mistery</h3>
-                          <p class="text-gray-400 mb-4">Jogo das portas: escolha a porta certa para escapar do alien — um erro e o jogo recomeça. Feito em HTML, CSS e JavaScript.</p>
-                        </div>
-                        <div class="flex justify-between items-center">
-                          <a href="https://math4ez.github.io/mistery-portal/" target="_blank" class="text-sm text-[#00ff9d] hover:underline">Ver projeto</a>
-                          <a href="https://github.com/math4ez/mistery-portal" target="_blank" class="github-icon w-8 h-8 bg-purple-500 rounded-full flex items-center justify-center hover:opacity-80 transition-opacity">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" class="w-5 h-5" alt="GitHub" />
-                          </a>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-<!-- Jogo 5 - web -->
-                  <div class="portfolio-item web" data-category="web">
-                    <div class="portfolio-card rounded-xl overflow-hidden h-full flex flex-col border border-gray-800 hover:border-[#00ff9d] transition-all duration-300">
-                      <div class="relative overflow-hidden">
-                        <img src="https://i.postimg.cc/0QQHbP2h/Captura-de-tela-2025-04-13-202114.png" alt="WeCacau" class="w-full h-48 object-cover transition-transform duration-500 hover:scale-110" />
-                        <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-0 hover:opacity-80 transition-opacity duration-300 flex items-end p-4">
-                          <div class="flex gap-2">
-                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">HTML</span>
-                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">CSS</span>
-                            <span class="tech-badge bg-[#00ff9d]/20 text-[#00ff9d] px-3 py-1 rounded-full text-xs">JavaScript</span>
-                          </div>
-                        </div>
-                      </div>
-                      <div class="p-6 flex-grow flex flex-col">
-                        <div class="flex-grow">
-                          <h3 class="text-xl font-bold mb-2">1°portfólio</h3>
-                          <p class="text-gray-400 mb-4">Meu primeiro portfólio, feito no 1º semestre da faculdade para praticar HTML, CSS e JavaScript e apresentar meus primeiros projetos.</p>
-                        </div>
-                        <div class="flex justify-between items-center">
-                          <a href="https://math4ez.github.io/portfolio00/" target="_blank" class="text-sm text-[#00ff9d] hover:underline">Ver projeto</a>
-                          <a href="https://github.com/math4ez/portfolio00" target="_blank" class="github-icon w-8 h-8 bg-purple-500 rounded-full flex items-center justify-center hover:opacity-80 transition-opacity">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" class="w-5 h-5" alt="GitHub" />
-                          </a>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                  </div>
-                </div>
-                <div class="text-center mt-8">
-                  <button id="verMaisProjetos" class="px-6 py-3 bg-transparent border-2 border-[#00ff9d] text-[#00ff9d] font-medium rounded-lg hover:bg-[#00ff9d] hover:text-black transition-all duration-300">Ver jogos e experimentos</button>
-                </div>
-              </div>
-            </section>
-            
-            <section id="contact" class="mb-16 px-4 sm:px-6 lg:px-8">
-              <div class="max-w-7xl mx-auto">
-                <h2 class="text-2xl md:text-3xl font-bold text-[#00ff9d]">CONTATO</h2>
-                <p class="text-xl mb-8 text-gray-400">Vamos trabalhar juntos?</p>
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                  <div class="contact-card p-8 rounded-xl fade-in group">
-                    <div class="flex items-center gap-6">
-                      <div class="contact-icon w-14 h-14 rounded-full flex items-center justify-center">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7 text-[#00ff9d]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
-                        </svg>
-                      </div>
-                      <div>
-                        <h3 class="text-xl font-bold mb-2">Email</h3>
-                        <a href="mailto:matheuslavrabrasil@gmail.com" class="text-gray-400 hover:text-[#00ff9d] transition-colors"> matheuslavrabrasil@gmail.com </a>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="contact-card p-8 rounded-xl fade-in group">
-                    <div class="flex items-center gap-6">
-                      <div class="contact-icon w-14 h-14 rounded-full flex items-center justify-center">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7 text-[#00ff9d]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
-                          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
-                        </svg>
-                      </div>
-                      <div>
-                        <h3 class="text-xl font-bold mb-2">Contato</h3>
-                        <a href="https://wa.me/5521970116588" target="_blank" class="text-gray-400 hover:text-[#00ff9d] transition-colors">(21)97011-6588</a>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="contact-card p-8 rounded-xl fade-in group">
-                    <div class="flex items-center gap-6">
-                      <div class="contact-icon w-14 h-14 rounded-full flex items-center justify-center">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7 text-[#00ff9d]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
-                        </svg>
-                      </div>
-                      <div>
-                        <h3 class="text-xl font-bold mb-2">Social</h3>
-                        <div class="flex gap-4 mt-2">
-                          <a href="https://www.linkedin.com/in/matheus-brasil-8a0528203/" target="_blank" class="w-10 h-10 bg-[#181717] rounded-full flex items-center justify-center hover:opacity-80 transition-opacity">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" class="w-6 h-6 invert" alt="LinkedIn" />
-                          </a>
-                          <a href="https://github.com/math4ez" target="_blank" class="w-10 h-10 bg-purple-500 rounded-full flex items-center justify-center hover:opacity-80 transition-opacity">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" class="w-6 h-6 invert" alt="GitHub" />
-                          </a>
-                          <a href="https://wa.me/5521970116588" target="_blank" aria-label="WhatsApp" class="w-10 h-10 bg-[#25D366] rounded-full flex items-center justify-center hover:opacity-80 transition-opacity">
-                            <i class="fab fa-whatsapp text-white text-xl"></i>
-                          </a>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div class="mt-1 p-8 contact-card rounded-xl fade-in">
-                  <h3 class="text-2xl font-bold mb-6">Envie uma mensagem</h3>
-                  <form id="contact-form" action="https://formspree.io/f/mblgbpow" method="POST" class="space-y-6">
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                      <div>
-                        <label for="name" class="block text-sm font-medium text-gray-400 mb-2">Nome</label>
-                        <input type="text" id="name" name="name" class="w-full px-4 py-3 bg-[#222222] border border-gray-700 rounded-lg focus:outline-none focus:border-[#00ff9d] transition-colors text-white" required />
-                      </div>
-                      <div>
-                        <label for="email" class="block text-sm font-medium text-gray-400 mb-2">Email</label>
-                        <input type="email" id="email" name="email" class="w-full px-4 py-3 bg-[#222222] border border-gray-700 rounded-lg focus:outline-none focus:border-[#00ff9d] transition-colors text-white" required />
-                      </div>
-                    </div>
-                    <div>
-                      <label for="subject" class="block text-sm font-medium text-gray-400 mb-2">Assunto</label>
-                      <input type="text" id="subject" name="subject" class="w-full px-4 py-3 bg-[#222222] border border-gray-700 rounded-lg focus:outline-none focus:border-[#00ff9d] transition-colors text-white" required />
-                    </div>
-                    <div>
-                      <label for="message" class="block text-sm font-medium text-gray-400 mb-2">Mensagem</label>
-                      <textarea id="message" name="message" rows="4" class="w-full px-4 py-3 bg-[#222222] border border-gray-700 rounded-lg focus:outline-none focus:border-[#00ff9d] transition-colors text-white resize-none" required></textarea>
-                    </div>
-                    <div>
-                      <button type="submit" class="w-full md:w-auto px-8 py-3 bg-[#00ff9d] text-black font-semibold rounded-lg hover:bg-opacity-90 transition-all transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-[#00ff9d] focus:ring-opacity-50"> Enviar Mensagem </button>
-                    </div>
-                  </form>
-                  <div id="thank-you-message" style="display: none">
-                    <h4 class="text-2xl font-semibold"> Obrigado pela sua mensagem! </h4>
-                    <p>Seu formulário foi enviado com sucesso.</p>
-                  </div>
-                </div>
-              </div>
-            </section>
-            <footer class="border-t border-gray-800 py-12 mt-16">
-              <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
-                  <div class="col-span-1 md:col-span-2">
-                    <div class="text-xl font-bold mb-4">
-                      <span class="text-white">MATHEUS BRASIL</span>
-                      <span class="block text-sm text-gray-400 mt-1">Analista de Suporte N2 · Governança de TI · IA</span>
-                    </div>
-                    <p class="text-gray-400 text-sm mb-6"> Infraestrutura de TI, governança e inteligência artificial a serviço de pessoas e processos. </p>
-                  </div>
-                  <div>
-                    <h4 class="text-lg font-semibold mb-4">Links Rápidos</h4>
-                    <ul class="space-y-2">
-                      <li>
-                        <a href="#home" class="text-gray-400 hover:text-[#00ff9d] transition-colors footer-link">Home</a>
-                      </li>
-                      <li>
-                        <a href="#about" class="text-gray-400 hover:text-[#00ff9d] transition-colors footer-link">Sobre</a>
-                      </li>
-                      <li>
-                        <a href="#portfolio" class="text-gray-400 hover:text-[#00ff9d] transition-colors footer-link">Portfolio</a>
-                      </li>
-                      <li>
-                        <a href="#contact" class="text-gray-400 hover:text-[#00ff9d] transition-colors footer-link">Contato</a>
-                      </li>
-                    </ul>
-                  </div>
-                  <div>
-                    <h4 class="text-lg font-semibold mb-4">Social</h4>
-                    <div class="flex space-x-4">
-                      <a href="https://www.linkedin.com/in/matheus-brasil-8a0528203/" target="_blank" id="linkedin" class="w-10 h-10 bg-[#222222] rounded-full flex items-center justify-center hover:bg-[#00ff9d] transition-all transform hover:scale-110">
-                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" class="w-5 h-5" alt="LinkedIn" />
-                      </a>
-                      <a href="https://github.com/math4ez" target="_blank" id="github" class="w-10 h-10 bg-purple-500 rounded-full flex items-center justify-center hover:bg-[#00ff9d] transition-all transform hover:scale-110">
-                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" class="w-6 h-6 invert" alt="GitHub" />
-                      </a>
-                    </div>
-                  </div>
-                </div>
-                <div class="border-t border-gray-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
-                  <p class="text-gray-400 text-sm mb-4 md:mb-0"> © 2026 Matheus Brasil. Todos os direitos reservados. </p>
-                  <div class="flex items-center space-x-4">
-                    <a href="#" class="text-gray-400 hover:text-[#00ff9d] transition-colors text-sm">Política de Privacidade</a>
-                    <span class="text-gray-600">•</span>
-                    <a href="#" class="text-gray-400 hover:text-[#00ff9d] transition-colors text-sm">Termos de Uso</a>
-                  </div>
-                </div>
-              </div>
-            </footer>
-          </div>
-          <!-- Navbar inferior fixa (mobile) -->
-          <nav class="md:hidden fixed bottom-0 left-0 right-0 z-50 bg-[#111111]/95 backdrop-blur-md border-t border-gray-800" aria-label="Navegação rápida">
-            <div class="flex justify-around items-center py-2">
-              <a href="#home" class="flex flex-col items-center gap-1 px-2 py-1 text-[11px] text-gray-300 hover:text-[#00ff9d] transition-colors"><i class="fas fa-house text-base"></i>Início</a>
-              <a href="#about" class="flex flex-col items-center gap-1 px-2 py-1 text-[11px] text-gray-300 hover:text-[#00ff9d] transition-colors"><i class="fas fa-user text-base"></i>Sobre</a>
-              <a href="#portfolio" class="flex flex-col items-center gap-1 px-2 py-1 text-[11px] text-gray-300 hover:text-[#00ff9d] transition-colors"><i class="fas fa-briefcase text-base"></i>Projetos</a>
-              <a href="./Curriculo-Matheus-Brasil.pdf" download="Curriculo-Matheus-Brasil.pdf" class="flex flex-col items-center gap-1 px-2 py-1 text-[11px] text-gray-300 hover:text-[#00ff9d] transition-colors"><i class="fas fa-file-arrow-down text-base"></i>CV</a>
-              <a href="#contact" class="flex flex-col items-center gap-1 px-2 py-1 text-[11px] text-gray-300 hover:text-[#00ff9d] transition-colors"><i class="fas fa-envelope text-base"></i>Contato</a>
+
+      <figure class="hero-photo">
+        <img src="https://i.postimg.cc/RF8Rw4Xg/Captura-de-tela-2025-03-30-214203.png" alt="Foto de Matheus Brasil" width="720" height="720" fetchpriority="high" decoding="async">
+      </figure>
+    </section>
+
+    <section class="section container" id="portfolio" aria-labelledby="projects-title">
+      <div class="section-heading">
+        <p class="eyebrow">Projetos</p>
+        <h2 id="projects-title">Trabalho que dá para abrir, testar e ler o código</h2>
+        <p>Os destaques vêm primeiro. Os demais projetos ficam recolhidos para a página continuar direta.</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="Filtrar projetos">
+        <button type="button" class="filter-button is-active" data-filter="all" aria-pressed="true">Todos</button>
+        <button type="button" class="filter-button" data-filter="ia" aria-pressed="false">IA</button>
+        <button type="button" class="filter-button" data-filter="web" aria-pressed="false">Web e apps</button>
+        <button type="button" class="filter-button" data-filter="games" aria-pressed="false">Jogos</button>
+      </div>
+
+      <p class="filter-status" id="filterStatus" aria-live="polite">Mostrando 6 projetos em destaque.</p>
+
+      <div class="project-grid" id="projectGrid">
+        <article class="project-card" data-category="ia" data-featured="true">
+          <img src="https://raw.githubusercontent.com/math4ez/detector-phishing-email/main/docs/screenshots/demo-phishing.png" alt="Tela da demo do detector de phishing classificando um e-mail suspeito" width="1200" height="675" loading="lazy" decoding="async">
+          <div class="project-body">
+            <p class="project-kicker">IA · Segurança</p>
+            <h3>Detector de phishing em e-mails</h3>
+            <p>Classifica e-mails como phishing ou legítimos e destaca sinais como urgência, links suspeitos e pedidos de dados.</p>
+            <p class="project-result">110 e-mails sintéticos em português. Acurácia de 1,00 na base de teste, com limitações documentadas no README.</p>
+            <ul class="tags" aria-label="Tecnologias"><li>Python</li><li>scikit-learn</li><li>TF-IDF</li><li>Streamlit</li></ul>
+            <div class="project-links">
+              <a href="./detector-phishing/">Testar demo</a>
+              <a href="https://github.com/math4ez/detector-phishing-email" target="_blank" rel="noopener noreferrer">Ver código</a>
             </div>
-          </nav>
-          <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
-          <script src="./script.js"></script>
-          <script>
-            // Projetos: destaques sempre visíveis; jogos e experimentos atrás do botão
-            document.addEventListener('DOMContentLoaded', function() {
-              var destaques = document.getElementById('destaquesSection');
-              var jogos = document.getElementById('jogosSection');
-              var btn = document.getElementById('verMaisProjetos');
-              if (!destaques || !jogos || !btn) return;
-              var expanded = false;
-              function activeFilter() {
-                var a = document.querySelector('.portfolio-filter.active');
-                return a ? a.getAttribute('data-filter') : 'all';
-              }
-              function sectionHasVisible(section) {
-                var items = section.querySelectorAll('.portfolio-item');
-                for (var i = 0; i < items.length; i++) {
-                  if (items[i].style.display !== 'none') return true;
-                }
-                return false;
-              }
-              function applyLimit() {
-                var filter = activeFilter();
-                if (filter === 'all') {
-                  destaques.style.display = '';
-                  jogos.style.display = expanded ? '' : 'none';
-                  btn.style.display = '';
-                  btn.textContent = expanded ? 'Ver menos projetos' : 'Ver jogos e experimentos';
-                } else {
-                  btn.style.display = 'none';
-                  destaques.style.display = sectionHasVisible(destaques) ? '' : 'none';
-                  jogos.style.display = sectionHasVisible(jogos) ? '' : 'none';
-                }
-              }
-              btn.addEventListener('click', function() {
-                expanded = !expanded;
-                applyLimit();
-                if (!expanded) {
-                  document.getElementById('portfolio').scrollIntoView({ behavior: 'smooth' });
-                }
-              });
-              document.querySelectorAll('.portfolio-filter').forEach(function(f) {
-                f.addEventListener('click', function() { setTimeout(applyLimit, 350); });
-              });
-              // Link "IA" da navbar: abre o portfólio já filtrado em IA
-              var navIa = document.getElementById('navIaLink');
-              if (navIa) {
-                navIa.addEventListener('click', function() {
-                  setTimeout(function() {
-                    var b = document.querySelector('.portfolio-filter[data-filter="ia"]');
-                    if (b) b.click();
-                  }, 50);
-                });
-              }
-              applyLimit();
-              setTimeout(applyLimit, 400);
-            });
-          </script>
-  </body>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="ia" data-featured="true">
+          <img src="https://raw.githubusercontent.com/math4ez/triagem-ia-chamados-suporte/main/docs/screenshots/demo-rede.png" alt="Tela da demo de triagem inteligente classificando um chamado de rede" width="1200" height="675" loading="lazy" decoding="async">
+          <div class="project-body">
+            <p class="project-kicker">IA · Suporte</p>
+            <h3>Triagem inteligente de chamados</h3>
+            <p>Classifica chamados por categoria e prioridade, sugere a primeira resposta e indica a meta de SLA.</p>
+            <p class="project-result">100 chamados em português. Validação cruzada: 87% em categoria e 61% em prioridade.</p>
+            <ul class="tags" aria-label="Tecnologias"><li>Python</li><li>scikit-learn</li><li>TF-IDF</li><li>Streamlit</li></ul>
+            <div class="project-links">
+              <a href="./triagem-ia/">Testar demo</a>
+              <a href="https://github.com/math4ez/triagem-ia-chamados-suporte" target="_blank" rel="noopener noreferrer">Ver código</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="web" data-featured="true">
+          <img src="https://raw.githubusercontent.com/math4ez/Projeto-3-idade/main/docs/screenshots/01-tela-inicial.png" alt="Tela inicial do site Tecnologia para a Terceira Idade" width="1200" height="675" loading="lazy" decoding="async">
+          <div class="project-body">
+            <p class="project-kicker">Web · Inclusão digital</p>
+            <h3>Tecnologia para a Terceira Idade</h3>
+            <p>Site com aulas passo a passo, quiz, glossário, ajuda para problemas comuns e recursos de acessibilidade.</p>
+            <p class="project-result">Produto completo no navegador, pensado para leitura simples e uso no celular.</p>
+            <ul class="tags" aria-label="Tecnologias"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Acessibilidade</li></ul>
+            <div class="project-links">
+              <a href="https://math4ez.github.io/Projeto-3-idade/" target="_blank" rel="noopener noreferrer">Abrir site</a>
+              <a href="https://github.com/math4ez/Projeto-3-idade" target="_blank" rel="noopener noreferrer">Ver código</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="web" data-featured="true">
+          <div class="project-visual document-visual" aria-hidden="true">
+            <span>Organizador de IR</span>
+            <ul><li>Informe de rendimentos <strong>OK</strong></li><li>Despesas médicas <strong>OK</strong></li><li>Previdência <strong>falta</strong></li></ul>
+          </div>
+          <div class="project-body">
+            <p class="project-kicker">App · Organização</p>
+            <h3>Organizador de Declaração de IR</h3>
+            <p>Checklist para reunir informes, despesas médicas e comprovantes de previdência antes da declaração anual.</p>
+            <p class="project-result">O repositório público traz a documentação do projeto; o código do app ainda não foi publicado.</p>
+            <ul class="tags" aria-label="Tecnologias"><li>Ionic</li><li>Angular</li><li>Firebase</li></ul>
+            <div class="project-links">
+              <a href="https://github.com/math4ez/Organizador-de-Declaracao-de-Imposto-de-Renda" target="_blank" rel="noopener noreferrer">Ver documentação</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="web" data-featured="true">
+          <img class="image-top" src="https://raw.githubusercontent.com/math4ez/ifoot/main/docs/screenshots/01-tela-de-login.png" alt="Tela de login do aplicativo Ifoot" width="900" height="1600" loading="lazy" decoding="async">
+          <div class="project-body">
+            <p class="project-kicker">Mobile · Android</p>
+            <h3>Ifoot</h3>
+            <p>Protótipo de aplicativo de fast food com login e catálogo, desenvolvido com Ionic, Angular e Firebase.</p>
+            <p class="project-result">Código e APK disponíveis no repositório; não há demo web pública.</p>
+            <ul class="tags" aria-label="Tecnologias"><li>Ionic</li><li>Angular</li><li>Firebase</li></ul>
+            <div class="project-links">
+              <a href="https://github.com/math4ez/ifoot" target="_blank" rel="noopener noreferrer">Ver código e APK</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="games" data-featured="true">
+          <img src="https://raw.githubusercontent.com/math4ez/quiz/main/docs/screenshots/01-tela-inicial.png" alt="Tela inicial do jogo Quiz" width="1200" height="675" loading="lazy" decoding="async">
+          <div class="project-body">
+            <p class="project-kicker">Jogo · Web</p>
+            <h3>Quiz</h3>
+            <p>Jogo de perguntas com categorias, níveis de dificuldade e tempo para responder.</p>
+            <p class="project-result">330 perguntas em 11 categorias, com demo jogável no navegador.</p>
+            <ul class="tags" aria-label="Tecnologias"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            <div class="project-links">
+              <a href="https://math4ez.github.io/quiz/" target="_blank" rel="noopener noreferrer">Jogar demo</a>
+              <a href="https://github.com/math4ez/quiz" target="_blank" rel="noopener noreferrer">Ver código</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="web" data-featured="false" hidden>
+          <img class="image-top" src="https://raw.githubusercontent.com/math4ez/conversor-de-moedas/main/docs/screenshots/tela-principal.png" alt="Tela principal do conversor de moedas" width="900" height="1600" loading="lazy" decoding="async">
+          <div class="project-body">
+            <p class="project-kicker">Web · Utilidade</p>
+            <h3>Sistema de Moedas</h3>
+            <p>Conversor de real para dólar e euro usando cotação externa.</p>
+            <ul class="tags" aria-label="Tecnologias"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>API</li></ul>
+            <div class="project-links"><a href="https://math4ez.github.io/conversor-de-moedas/dist/" target="_blank" rel="noopener noreferrer">Abrir demo</a><a href="https://github.com/math4ez/conversor-de-moedas" target="_blank" rel="noopener noreferrer">Ver código</a></div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="web" data-featured="false" hidden>
+          <img src="https://raw.githubusercontent.com/math4ez/Pomodoro/main/docs/screenshots/tela-principal.png" alt="Tela principal do timer Pomodoro" width="1200" height="675" loading="lazy" decoding="async">
+          <div class="project-body">
+            <p class="project-kicker">Web · Produtividade</p>
+            <h3>Pomodoro</h3>
+            <p>Timer configurável para ciclos de foco e pausa.</p>
+            <ul class="tags" aria-label="Tecnologias"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            <div class="project-links"><a href="https://math4ez.github.io/Pomodoro/" target="_blank" rel="noopener noreferrer">Abrir demo</a><a href="https://github.com/math4ez/Pomodoro" target="_blank" rel="noopener noreferrer">Ver código</a></div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="games" data-featured="false" hidden>
+          <img class="image-top" src="https://raw.githubusercontent.com/math4ez/jogo-memoria/main/docs/screenshots/tela-principal.png" alt="Tabuleiro do jogo da memória" width="900" height="1600" loading="lazy" decoding="async">
+          <div class="project-body">
+            <p class="project-kicker">Jogo · Web</p>
+            <h3>Jogo da memória</h3>
+            <p>Jogo de pares com símbolos e conceitos de JavaScript.</p>
+            <ul class="tags" aria-label="Tecnologias"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            <div class="project-links"><a href="https://math4ez.github.io/jogo-memoria/" target="_blank" rel="noopener noreferrer">Jogar demo</a><a href="https://github.com/math4ez/jogo-memoria" target="_blank" rel="noopener noreferrer">Ver código</a></div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="games" data-featured="false" hidden>
+          <img src="https://raw.githubusercontent.com/math4ez/anime-fight/main/docs/screenshots/tela-principal.png" alt="Tela principal do jogo Anime Fight" width="1200" height="675" loading="lazy" decoding="async">
+          <div class="project-body">
+            <p class="project-kicker">Jogo · Web</p>
+            <h3>Anime Fight</h3>
+            <p>Monte um time de três personagens e dispute batalhas em melhor de três.</p>
+            <ul class="tags" aria-label="Tecnologias"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            <div class="project-links"><a href="https://math4ez.github.io/anime-fight/" target="_blank" rel="noopener noreferrer">Jogar demo</a><a href="https://github.com/math4ez/anime-fight" target="_blank" rel="noopener noreferrer">Ver código</a></div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="games" data-featured="false" hidden>
+          <img class="image-top" src="https://raw.githubusercontent.com/math4ez/desafio-kakegurui/main/docs/screenshots/jogo.png" alt="Tela do jogo Desafio Kakegurui" width="900" height="1600" loading="lazy" decoding="async">
+          <div class="project-body">
+            <p class="project-kicker">Jogo · Web</p>
+            <h3>Desafio Kakegurui</h3>
+            <p>Pedra, papel e tesoura contra a CPU, com placar e verificação de idade.</p>
+            <ul class="tags" aria-label="Tecnologias"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            <div class="project-links"><a href="https://math4ez.github.io/desafio-kakegurui/src/" target="_blank" rel="noopener noreferrer">Jogar demo</a><a href="https://github.com/math4ez/desafio-kakegurui" target="_blank" rel="noopener noreferrer">Ver código</a></div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="games" data-featured="false" hidden>
+          <img src="https://raw.githubusercontent.com/math4ez/mistery-portal/main/docs/screenshots/tela-inicial.png" alt="Tela inicial do jogo Portal Mistery" width="1200" height="675" loading="lazy" decoding="async">
+          <div class="project-body">
+            <p class="project-kicker">Jogo · Web</p>
+            <h3>Portal Mistery</h3>
+            <p>Escolha as portas certas, use ajudas e tente escapar do alien.</p>
+            <ul class="tags" aria-label="Tecnologias"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            <div class="project-links"><a href="https://math4ez.github.io/mistery-portal/" target="_blank" rel="noopener noreferrer">Jogar demo</a><a href="https://github.com/math4ez/mistery-portal" target="_blank" rel="noopener noreferrer">Ver código</a></div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="web" data-featured="false" hidden>
+          <img src="https://raw.githubusercontent.com/math4ez/portfolio00/main/docs/screenshots/inicio.png" alt="Tela inicial do primeiro portfólio de Matheus" width="1200" height="675" loading="lazy" decoding="async">
+          <div class="project-body">
+            <p class="project-kicker">Web · Histórico</p>
+            <h3>Primeiro portfólio</h3>
+            <p>Versão feita no início da faculdade para praticar front-end e apresentar os primeiros projetos.</p>
+            <ul class="tags" aria-label="Tecnologias"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            <div class="project-links"><a href="https://math4ez.github.io/portfolio00/" target="_blank" rel="noopener noreferrer">Abrir site</a><a href="https://github.com/math4ez/portfolio00" target="_blank" rel="noopener noreferrer">Ver código</a></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="projects-actions">
+        <button class="button button-secondary" id="moreProjectsButton" type="button" aria-expanded="false">Ver mais projetos</button>
+        <a class="text-link" href="https://github.com/math4ez?tab=repositories" target="_blank" rel="noopener noreferrer">Todos os repositórios no GitHub ↗</a>
+      </div>
+    </section>
+
+    <section class="section container" id="experiencia" aria-labelledby="experience-title">
+      <div class="section-heading">
+        <p class="eyebrow">Experiência</p>
+        <h2 id="experience-title">Operação real, com responsabilidade e SLA</h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item">
+          <div>
+            <h3>Analista de Suporte N2</h3>
+            <p class="meta">TRT1-RJ · Stefanini · 2025–presente</p>
+          </div>
+          <p>Sustentação de infraestrutura crítica: diagnóstico de rede TCP/IP, DNS, DHCP e IPv4; administração de Active Directory e GPOs; suporte a servidores e estações Windows; atendimento com SLA e foco na experiência do usuário.</p>
+        </article>
+        <article class="timeline-item">
+          <div>
+            <h3>Professor de música</h3>
+            <p class="meta">Escola Música&amp;Cia / Santo Agostinho, Leblon · 2023–2025</p>
+          </div>
+          <p>Aulas para diferentes perfis de alunos, com comunicação, didática e gestão de pessoas — base que também aparece no atendimento e no treinamento de usuários.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="competencias" aria-labelledby="skills-title">
+      <div class="section-heading">
+        <p class="eyebrow">Competências</p>
+        <h2 id="skills-title">Uma visão só, sem repetir tecnologias</h2>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card">
+          <h3>Infraestrutura e suporte</h3>
+          <ul class="tags"><li>Suporte N2</li><li>Active Directory e GPOs</li><li>Windows Server</li><li>Redes TCP/IP</li><li>DNS e DHCP</li><li>Microsoft 365</li><li>SLA e ITSM</li></ul>
+        </article>
+        <article class="skill-card">
+          <h3>IA e dados</h3>
+          <ul class="tags"><li>Python</li><li>scikit-learn</li><li>TF-IDF</li><li>Fundamentos de IA no Azure</li><li>SQL e MySQL</li><li>Excel para análise</li></ul>
+        </article>
+        <article class="skill-card">
+          <h3>Governança e gestão</h3>
+          <ul class="tags"><li>Governança de TI</li><li>ITIL 4</li><li>Gestão de processos</li><li>Qualidade</li><li>Scrum e Kanban</li><li>MS Project</li></ul>
+        </article>
+        <article class="skill-card">
+          <h3>Desenvolvimento</h3>
+          <ul class="tags"><li>JavaScript e TypeScript</li><li>HTML e CSS</li><li>Angular e Ionic</li><li>Java</li><li>PHP</li><li>Git e GitHub</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="formacao" aria-labelledby="education-title">
+      <div class="section-heading">
+        <p class="eyebrow">Formação e cursos</p>
+        <h2 id="education-title">Base acadêmica e atualização contínua</h2>
+      </div>
+      <div class="education-grid">
+        <article class="education-card">
+          <p class="meta">Senac São Paulo · conclusão prevista em jan/2027</p>
+          <h3>Pós-graduação em Governança e Gestão de TI</h3>
+          <p>Gestão da qualidade e de processos de TI e gestão de fornecedores de tecnologia.</p>
+        </article>
+        <article class="education-card">
+          <p class="meta">UNISUAM · 2023–2025</p>
+          <h3>Análise e Desenvolvimento de Sistemas</h3>
+          <p>Desenvolvimento web e mobile, arquitetura de sistemas e banco de dados.</p>
+        </article>
+        <article class="education-card">
+          <p class="meta">UNIRIO · 2018–2022</p>
+          <h3>Licenciatura em Música</h3>
+          <p>Formação em ensino, comunicação e trabalho com diferentes perfis de aprendizagem.</p>
+        </article>
+      </div>
+
+      <div class="courses" aria-label="Cursos concluídos">
+        <article><div><h3>AI-900 — Fundamentos de IA no Azure</h3><p>Fundação Bradesco · dez/2026 · 16h</p></div><span>Curso concluído</span></article>
+        <article><div><h3>Torne-se Especialista em Microsoft 365</h3><p>LinkedIn Learning · dez/2026 · 19h</p></div><span>Curso concluído</span></article>
+        <article><div><h3>ITIL 4 e fundamentos da gestão de serviços de TI</h3><p>Udemy · ago/2025</p></div><span>Curso concluído</span></article>
+        <article><div><h3>Excel com Inteligência Artificial</h3><p>DIO / Santander · jun/2025</p></div><span>Curso concluído</span></article>
+        <article><div><h3>Desenvolvimento de banco de dados com SQL</h3><p>Udemy</p></div><span>Curso concluído</span></article>
+      </div>
+    </section>
+
+    <section class="section container" id="contact" aria-labelledby="contact-title">
+      <div class="contact-grid">
+        <div>
+          <p class="eyebrow">Contato</p>
+          <h2 id="contact-title">Vamos conversar</h2>
+          <p class="contact-intro">Para oportunidades, projetos ou troca de experiência em suporte, IA, dados e governança.</p>
+          <ul class="contact-links">
+            <li><span>E-mail</span><a href="mailto:matheuslavrabrasil@gmail.com">matheuslavrabrasil@gmail.com</a></li>
+            <li><span>WhatsApp</span><a href="https://wa.me/5521970116588" target="_blank" rel="noopener noreferrer">(21) 97011-6588</a></li>
+            <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/matheus-brasil-8a0528203/" target="_blank" rel="noopener noreferrer">/in/matheus-brasil-8a0528203</a></li>
+            <li><span>GitHub</span><a href="https://github.com/math4ez" target="_blank" rel="noopener noreferrer">github.com/math4ez</a></li>
+          </ul>
+        </div>
+
+        <form class="contact-form" id="contact-form" action="https://formspree.io/f/mblgbpow" method="POST">
+          <div>
+            <label for="name">Nome</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div>
+            <label for="email">E-mail</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div>
+            <label for="message">Mensagem</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+          </div>
+          <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" class="honeypot">
+          <button class="button button-primary" type="submit">Enviar mensagem</button>
+          <p class="form-status" id="formStatus" aria-live="polite"></p>
+          <p class="privacy-note">Os dados do formulário são usados apenas para responder ao contato.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p>© <span id="year">2026</span> Matheus Brasil</p>
+      <nav aria-label="Links do rodapé">
+        <a href="#portfolio">Projetos</a>
+        <a href="#experiencia">Experiência</a>
+        <a href="#contact">Contato</a>
+        <a href="https://github.com/math4ez" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
+    </div>
+  </footer>
+
+  <nav class="mobile-nav" aria-label="Navegação móvel">
+    <a href="#inicio">Início</a>
+    <a href="#portfolio">Projetos</a>
+    <a href="#portfolio" data-filter-link="ia">IA</a>
+    <a href="./Curriculo-Matheus-Brasil.pdf" download="Curriculo-Matheus-Brasil.pdf">CV</a>
+    <a href="#contact">Contato</a>
+  </nav>
+
+  <script src="./script.js" defer></script>
+</body>
 </html>
