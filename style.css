@@ -240,3 +240,25 @@ h3 { margin: 0; font-size: 1.28rem; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
+
+/* Formação refinada */
+.education-card { position: relative; }
+.education-card-featured {
+  border-color: rgba(124, 227, 161, .45);
+  background: linear-gradient(145deg, rgba(124,227,161,.12), var(--card) 58%);
+}
+.education-status {
+  display: inline-flex; margin-bottom: 14px; padding: 5px 9px;
+  border: 1px solid rgba(124,227,161,.4); border-radius: 999px;
+  color: var(--accent); font-size: .72rem; font-weight: 900;
+  letter-spacing: .08em; text-transform: uppercase;
+}
+.courses-title { margin: 34px 0 4px; font-size: 1.15rem; }
+.courses span {
+  padding: 5px 9px; border: 1px solid rgba(124,227,161,.35);
+  border-radius: 999px; background: rgba(124,227,161,.08);
+}
+@media (max-width: 680px) {
+  .courses article { flex-direction: row; align-items: center; }
+  .courses h3 { font-size: 1rem; }
+}
