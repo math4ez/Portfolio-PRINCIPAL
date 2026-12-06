@@ -27,6 +27,7 @@ body {
   line-height: 1.6;
 }
 img { display: block; max-width: 100%; }
+[hidden] { display: none !important; }
 a { color: inherit; }
 button, input, textarea { font: inherit; }
 :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
@@ -103,7 +104,6 @@ h3 { margin: 0; font-size: 1.28rem; }
 }
 .hero-photo img {
   width: 100%; height: auto; aspect-ratio: 1; object-fit: cover;
-  transform: scale(1.38); transform-origin: center 66%;
 }
 
 .section { padding: clamp(46px, 6.5vw, 72px) 0; scroll-margin-top: 84px; }
@@ -127,15 +127,6 @@ h3 { margin: 0; font-size: 1.28rem; }
 }
 .project-card[hidden] { display: none; }
 .project-card > img, .project-visual { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: var(--card-2); }
-.project-card > img.image-top { object-position: top center; }
-.project-card > img.image-focus-moedas { object-position: center 62%; }
-.project-card > img.image-focus-memoria { object-position: center 30%; }
-.project-card > img.image-focus-anime { object-position: center 50%; }
-.project-media { overflow: hidden; aspect-ratio: 16 / 9; background: var(--card-2); }
-.project-media img { width: 100%; height: 100%; object-fit: cover; }
-.project-media img.image-zoom-detector { transform: scale(1.45); transform-origin: center 45%; }
-.project-media img.image-zoom-triagem { transform: scale(1.35); transform-origin: center 48%; }
-.project-media img.image-zoom-ifoot { object-position: top center; transform: scale(1.30); transform-origin: center top; }
 .document-visual {
   display: flex; flex-direction: column; justify-content: center; gap: 14px; padding: 24px;
   background: linear-gradient(135deg, #17352a, #141a17 68%);
