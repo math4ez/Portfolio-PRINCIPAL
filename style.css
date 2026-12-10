@@ -492,3 +492,18 @@ body {
 .flow-steps p { margin: 5px 0 8px; color: var(--muted); font-size: .94rem; }
 .flow-steps a { color: var(--accent); font-weight: 850; text-underline-offset: 4px; }
 @media (max-width: 800px) { .flow-steps { grid-template-columns: 1fr; } .flow-case { padding: 18px; } }
+
+.recommendation-strip { padding: 0 0 clamp(30px, 4vw, 44px); }
+.recommendation {
+  margin: 0; padding: 20px 22px;
+  border: 1px solid var(--border); border-left: 3px solid var(--accent);
+  border-radius: var(--radius); background: var(--card);
+}
+.recommendation blockquote { margin: 0; }
+.recommendation blockquote p { margin: 0; font-size: 1.05rem; line-height: 1.55; }
+.recommendation figcaption {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px;
+  margin-top: 12px; color: var(--muted); font-size: .94rem;
+}
+.recommendation figcaption strong { color: var(--text); }
+@media (max-width: 640px) { .recommendation { padding: 18px; } }
