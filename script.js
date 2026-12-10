@@ -38,13 +38,13 @@
 
     if (moreButton) {
       moreButton.hidden = activeFilter !== 'all';
-      moreButton.textContent = showingMore ? 'Mostrar só os destaques' : 'Ver mais projetos';
+      moreButton.textContent = showingMore ? 'Mostrar só IA e automação' : 'Ver outros projetos';
       moreButton.setAttribute('aria-expanded', String(showingMore));
     }
 
     if (filterStatus) {
       filterStatus.textContent = activeFilter === 'all' && !showingMore
-        ? `Mostrando ${visible} projetos em destaque.`
+        ? `Mostrando ${visible} projetos de IA e automação.`
         : `Mostrando ${visible} ${labels[activeFilter]}.`;
     }
   }
