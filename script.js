@@ -114,9 +114,9 @@
     },
     triagem: {
       title: 'Triagem inteligente de chamados',
-      image: './assets/triagem-ia.webp',
-      alt: 'Tela da demo de triagem inteligente classificando um chamado de rede',
-      description: 'Classifica chamados por categoria e prioridade, sugere a primeira resposta e envia o registro padronizado ao relatório de SLA. Validação cruzada: 87% em categoria e 61% em prioridade.',
+      image: './assets/triagem-ia.svg',
+      alt: 'Tela da demo de triagem inteligente classificando um chamado de Microsoft 365',
+      description: 'Classifica chamados nas 7 categorias reais do dataset público Classification of IT Support Tickets (Zenodo, CC BY 4.0): 2.229 chamados anonimizados, acurácia de 80,5% e F1 macro 0,7827 nos 657 de teste. Prioridade só por regra de impacto, sem métrica. Envia o registro padronizado ao relatório de SLA.',
       technologies: ['Python', 'TF-IDF', 'LogisticRegression'],
       demo: './triagem-ia/',
       code: 'https://github.com/math4ez/triagem-ia-chamados-suporte'
