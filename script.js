@@ -4,6 +4,7 @@
   const projectCards = [...document.querySelectorAll('.project-card')];
   const moreButton = document.getElementById('moreProjectsButton');
   const filterStatus = document.getElementById('filterStatus');
+  const flowCase = document.getElementById('flowCase');
   const labels = {
     all: 'projetos',
     ia: 'projetos de IA e automação',
@@ -42,10 +43,16 @@
       moreButton.setAttribute('aria-expanded', String(showingMore));
     }
 
+    if (flowCase) flowCase.hidden = activeFilter === 'web' || activeFilter === 'games';
+
     if (filterStatus) {
-      filterStatus.textContent = activeFilter === 'all' && !showingMore
-        ? `Mostrando ${visible} projetos de IA e automação.`
-        : `Mostrando ${visible} ${labels[activeFilter]}.`;
+      if (activeFilter === 'ia' || (activeFilter === 'all' && !showingMore)) {
+        filterStatus.textContent = `Case integrado + ${visible} projetos de IA e automação.`;
+      } else if (activeFilter === 'all') {
+        filterStatus.textContent = `Mostrando o case integrado e ${visible} projetos.`;
+      } else {
+        filterStatus.textContent = `Mostrando ${visible} ${labels[activeFilter]}.`;
+      }
     }
   }
 
@@ -93,6 +100,65 @@
   }
 
   renderProjects();
+
+
+  const caseProjects = {
+    rag: {
+      title: 'Assistente de suporte com RAG',
+      image: './assets/assistente-suporte-rag.webp',
+      alt: 'Tela do assistente de suporte com RAG respondendo sobre VPN e mostrando as fontes',
+      description: 'Responde a partir de procedimentos de TI com busca semântica, aceita upload de documentos e consulta a documentação oficial do Microsoft Learn. Avaliação local: 22 de 22 perguntas.',
+      demo: './assistente-suporte/',
+      code: 'https://github.com/math4ez/assistente-suporte-rag'
+    },
+    triagem: {
+      title: 'Triagem inteligente de chamados',
+      image: './assets/triagem-ia.webp',
+      alt: 'Tela da demo de triagem inteligente classificando um chamado de rede',
+      description: 'Classifica chamados por categoria e prioridade, sugere a primeira resposta e envia o registro padronizado ao relatório de SLA. Validação cruzada: 87% em categoria e 61% em prioridade.',
+      demo: './triagem-ia/',
+      code: 'https://github.com/math4ez/triagem-ia-chamados-suporte'
+    },
+    relatorio: {
+      title: 'Relatório automático de chamados',
+      image: './assets/relatorio-chamados.webp',
+      alt: 'Tela do gerador automático de relatório de chamados com indicadores de resolução e SLA',
+      description: 'Recebe o CSV da triagem por IA ou uma exportação comum e gera indicadores de volume, resolução, tempo médio e SLA. Na demo: 240 chamados sintéticos, 87,1% resolvidos e 86,6% dentro do SLA.',
+      demo: './relatorio-chamados/',
+      code: 'https://github.com/math4ez/relatorio-automatico-chamados-suporte'
+    }
+  };
+  const caseDialog = document.getElementById('caseDialog');
+  const caseDialogClose = document.getElementById('caseDialogClose');
+  let caseDialogTrigger = null;
+
+  if (caseDialog && caseDialogClose) {
+    document.querySelectorAll('[data-case-project]').forEach((button) => {
+      button.addEventListener('click', () => {
+        const project = caseProjects[button.dataset.caseProject];
+        if (!project) return;
+        caseDialogTrigger = button;
+        document.getElementById('caseDialogTitle').textContent = project.title;
+        document.getElementById('caseDialogDescription').textContent = project.description;
+        const image = document.getElementById('caseDialogImage');
+        image.src = project.image;
+        image.alt = project.alt;
+        document.getElementById('caseDialogDemo').href = project.demo;
+        document.getElementById('caseDialogCode').href = project.code;
+        caseDialog.showModal();
+        caseDialogClose.focus();
+      });
+    });
+
+    caseDialogClose.addEventListener('click', () => caseDialog.close());
+    caseDialog.addEventListener('click', (event) => {
+      const rect = caseDialog.getBoundingClientRect();
+      const inside = event.clientX >= rect.left && event.clientX <= rect.right
+        && event.clientY >= rect.top && event.clientY <= rect.bottom;
+      if (!inside) caseDialog.close();
+    });
+    caseDialog.addEventListener('close', () => caseDialogTrigger?.focus());
+  }
 
   const coursesTrack = document.getElementById('coursesTrack');
   const coursesPrev = document.querySelector('[data-courses-prev]');

@@ -507,3 +507,32 @@ body {
 }
 .recommendation figcaption strong { color: var(--text); }
 @media (max-width: 640px) { .recommendation { padding: 18px; } }
+
+/* Prints clicáveis do case integrado */
+.flow-case[hidden] { display: none; }
+.flow-step-open {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px;
+  margin: 0; padding: 0; border: 0; background: none; color: var(--text);
+  font: inherit; text-align: left; cursor: pointer;
+}
+.flow-step-open strong { font-size: 1rem; text-decoration: underline; text-decoration-color: rgba(0,230,154,.55); text-underline-offset: 4px; }
+.flow-step-open small { color: var(--accent); font-size: .82rem; font-weight: 850; }
+.flow-step-open:hover strong, .flow-step-open:focus-visible strong { color: var(--accent); }
+.case-dialog {
+  width: min(760px, calc(100vw - 32px)); max-height: calc(100dvh - 32px);
+  padding: 0; border: 1px solid var(--border); border-radius: var(--radius);
+  background: var(--card); color: var(--text); box-shadow: var(--shadow);
+}
+.case-dialog::backdrop { background: rgba(4, 8, 6, .78); }
+.case-dialog-panel { position: relative; overflow: auto; max-height: calc(100dvh - 34px); }
+.case-dialog-panel > img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: var(--card-2); }
+.case-dialog-body { padding: 20px 22px 24px; }
+.case-dialog-body h3 { margin: 0; font-size: 1.3rem; }
+.case-dialog-body p { margin: 10px 0 0; color: var(--muted); }
+.case-dialog-close {
+  position: absolute; top: 12px; right: 12px; z-index: 1;
+  width: 44px; height: 44px; border: 1px solid var(--border); border-radius: 50%;
+  background: rgba(16,19,18,.88); color: var(--text); font-size: 1.5rem; line-height: 1; cursor: pointer;
+}
+.case-dialog-close:hover { border-color: var(--accent); color: var(--accent); }
+@media (max-width: 640px) { .case-dialog-body { padding: 16px 18px 20px; } }

@@ -18,7 +18,7 @@
   <meta name="twitter:image" content="https://math4ez.github.io/Portfolio-PRINCIPAL/og-image.png">
   <meta name="theme-color" content="#101312">
   <link rel="icon" type="image/png" href="./favicon.png">
-  <link rel="stylesheet" href="./style.css?v=20261209-ia-case">
+  <link rel="stylesheet" href="./style.css?v=20261209-case-prints">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -109,18 +109,18 @@
         <button type="button" class="filter-button" data-filter="games" aria-pressed="false">Jogos</button>
       </div>
 
-      <p class="filter-status" id="filterStatus" aria-live="polite">Mostrando 5 projetos de IA e automação.</p>
+      <p class="filter-status" id="filterStatus" aria-live="polite">Case integrado + 2 projetos de IA e automação.</p>
 
-      <div class="flow-case" aria-label="Case integrado de suporte assistido por IA">
+      <div class="flow-case" id="flowCase" aria-label="Case integrado de suporte assistido por IA">
         <div class="flow-case-head">
           <p class="project-kicker">Case integrado</p>
           <h3>Suporte assistido por IA, de ponta a ponta</h3>
           <p>Três demos independentes que simulam o mesmo fluxo de suporte, com dados de exemplo e limitações documentadas em cada projeto.</p>
         </div>
         <ol class="flow-steps">
-          <li><span>1</span><div><strong>Assistente RAG</strong><p>Responde a partir de procedimentos, mostrando as fontes.</p><a href="./assistente-suporte/">Testar demo</a></div></li>
-          <li><span>2</span><div><strong>Triagem inteligente</strong><p>Classifica categoria e prioridade e sugere a primeira resposta.</p><a href="./triagem-ia/">Testar demo</a></div></li>
-          <li><span>3</span><div><strong>Relatório de SLA</strong><p>Transforma os registros em indicadores de resolução e prazo.</p><a href="./relatorio-chamados/">Testar demo</a></div></li>
+          <li><span aria-hidden="true">1</span><div><button class="flow-step-open" type="button" data-case-project="rag" aria-haspopup="dialog"><strong>Assistente RAG</strong><small>Ver print</small></button><p>Responde a partir de procedimentos, mostrando as fontes.</p><a href="./assistente-suporte/">Testar demo</a></div></li>
+          <li><span aria-hidden="true">2</span><div><button class="flow-step-open" type="button" data-case-project="triagem" aria-haspopup="dialog"><strong>Triagem inteligente</strong><small>Ver print</small></button><p>Classifica categoria e prioridade e sugere a primeira resposta.</p><a href="./triagem-ia/">Testar demo</a></div></li>
+          <li><span aria-hidden="true">3</span><div><button class="flow-step-open" type="button" data-case-project="relatorio" aria-haspopup="dialog"><strong>Relatório de SLA</strong><small>Ver print</small></button><p>Transforma os registros em indicadores de resolução e prazo.</p><a href="./relatorio-chamados/">Testar demo</a></div></li>
         </ol>
       </div>
 
@@ -140,20 +140,6 @@
           </div>
         </article>
 
-        <article class="project-card" data-category="ia" data-featured="true">
-          <img src="./assets/assistente-suporte-rag.webp" alt="Tela do assistente de suporte com RAG respondendo sobre VPN e mostrando as fontes" width="800" height="450" loading="lazy" decoding="async">
-          <div class="project-body">
-            <p class="project-kicker">IA · RAG · Suporte</p>
-            <h3>Assistente de suporte com RAG</h3>
-            <p>Responde a partir de procedimentos de TI com busca semântica, aceita upload de documentos e consulta em tempo real a documentação oficial do Microsoft Learn.</p>
-            <p class="project-result">12 guias, 48 trechos, upload indexado e fonte oficial ao vivo. Avaliação local: 22 de 22 perguntas.</p>
-            <ul class="tags" aria-label="Tecnologias"><li>Python</li><li>FastAPI</li><li>RAG</li><li>Microsoft Learn</li></ul>
-            <div class="project-links">
-              <a href="./assistente-suporte/">Testar demo</a>
-              <a href="https://github.com/math4ez/assistente-suporte-rag" target="_blank" rel="noopener noreferrer">Ver código</a>
-            </div>
-          </div>
-        </article>
 
         <article class="project-card" data-category="ia" data-featured="true">
           <img src="./assets/detector-phishing.webp" alt="Tela da demo do detector de phishing classificando um e-mail suspeito" width="800" height="450" loading="lazy" decoding="async">
@@ -170,35 +156,7 @@
           </div>
         </article>
 
-        <article class="project-card" data-category="ia" data-featured="true">
-          <img src="./assets/triagem-ia.webp" alt="Tela da demo de triagem inteligente classificando um chamado de rede" width="800" height="450" loading="lazy" decoding="async">
-          <div class="project-body">
-            <p class="project-kicker">IA · Suporte</p>
-            <h3>Triagem inteligente de chamados</h3>
-            <p>Classifica chamados por categoria e prioridade, sugere a primeira resposta e envia o registro padronizado ao relatório de SLA.</p>
-            <p class="project-result">100 chamados em português. Validação cruzada: 87% em categoria e 61% em prioridade.</p>
-            <ul class="tags" aria-label="Tecnologias"><li>Python</li><li>scikit-learn</li><li>TF-IDF</li><li>Streamlit</li></ul>
-            <div class="project-links">
-              <a href="./triagem-ia/">Testar demo</a>
-              <a href="https://github.com/math4ez/triagem-ia-chamados-suporte" target="_blank" rel="noopener noreferrer">Ver código</a>
-            </div>
-          </div>
-        </article>
 
-        <article class="project-card" data-category="ia" data-featured="true">
-          <img src="./assets/relatorio-chamados.webp" alt="Tela do gerador automático de relatório de chamados com indicadores de resolução e SLA" width="800" height="450" loading="lazy" decoding="async">
-          <div class="project-body">
-            <p class="project-kicker">Automação · Dados</p>
-            <h3>Relatório automático de chamados</h3>
-            <p>Recebe o CSV da triagem por IA ou uma exportação comum e gera indicadores de volume, resolução, tempo médio e SLA.</p>
-            <p class="project-result">240 chamados sintéticos na demo: 87,1% resolvidos e 86,6% dentro do SLA.</p>
-            <ul class="tags" aria-label="Tecnologias"><li>Python</li><li>pandas</li><li>openpyxl</li><li>Streamlit</li></ul>
-            <div class="project-links">
-              <a href="./relatorio-chamados/">Testar demo</a>
-              <a href="https://github.com/math4ez/relatorio-automatico-chamados-suporte" target="_blank" rel="noopener noreferrer">Ver código</a>
-            </div>
-          </div>
-        </article>
 
         <article class="project-card" data-category="web" data-featured="false" hidden>
           <img src="./assets/tecnologia-terceira-idade.webp" alt="Tela inicial do site Tecnologia para a Terceira Idade" width="800" height="450" loading="lazy" decoding="async">
@@ -488,6 +446,21 @@
         </form>
       </div>
     </section>
+
+    <dialog class="case-dialog" id="caseDialog" aria-labelledby="caseDialogTitle">
+      <div class="case-dialog-panel">
+        <button class="case-dialog-close" id="caseDialogClose" type="button" aria-label="Fechar print do projeto">×</button>
+        <img id="caseDialogImage" src="./assets/assistente-suporte-rag.webp" alt="" width="800" height="450">
+        <div class="case-dialog-body">
+          <h3 id="caseDialogTitle">Projeto</h3>
+          <p id="caseDialogDescription"></p>
+          <div class="project-links">
+            <a id="caseDialogDemo" href="./assistente-suporte/">Ver demo</a>
+            <a id="caseDialogCode" href="https://github.com/math4ez/assistente-suporte-rag" target="_blank" rel="noopener noreferrer">Ver código</a>
+          </div>
+        </div>
+      </div>
+    </dialog>
   </main>
 
   <footer class="site-footer">
@@ -510,6 +483,6 @@
     <a href="#contact">Contato</a>
   </nav>
 
-  <script src="./script.js?v=20261209-ia-case" defer></script>
+  <script src="./script.js?v=20261209-case-prints" defer></script>
 </body>
 </html>
