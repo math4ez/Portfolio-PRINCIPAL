@@ -18,7 +18,7 @@
   <meta name="twitter:image" content="https://math4ez.github.io/Portfolio-PRINCIPAL/og-image.png">
   <meta name="theme-color" content="#101312">
   <link rel="icon" type="image/png" href="./favicon.png">
-  <link rel="stylesheet" href="./style.css?v=20261209-case-prints">
+  <link rel="stylesheet" href="./style.css?v=20261209-cards-curtos">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -130,9 +130,8 @@
           <div class="project-body">
             <p class="project-kicker">IA · Documentação · GitHub</p>
             <h3>Gerador inteligente de documentação de APIs</h3>
-            <p>Lê repositórios públicos com Python, Java, C#, HTML, CSS, JavaScript e TypeScript, extrai endpoints, classes, páginas, componentes, schemas e integrações, e gera Markdown e OpenAPI com evidências.</p>
-            <p class="project-result">Code extractor com AST, regras para Java/C# e parsers web, com síntese opcional por LLM. Identificou os 9 endpoints do assistente RAG e 11 componentes Angular/Ionic no Ifoot.</p>
-            <ul class="tags" aria-label="Tecnologias"><li>Python</li><li>Java</li><li>C#</li><li>HTML/CSS</li><li>JavaScript</li><li>TypeScript</li><li>GitHub API</li></ul>
+            <p>Gera Markdown e OpenAPI de repositórios públicos com evidências no código; achou os 9 endpoints do assistente RAG.</p>
+            <ul class="tags" aria-label="Tecnologias"><li>Python</li><li>AST</li><li>GitHub API</li><li>LLM</li></ul>
             <div class="project-links">
               <a href="./gerador-documentacao-api/">Testar demo</a>
               <a href="https://github.com/math4ez/gerador-documentacao-api" target="_blank" rel="noopener noreferrer">Ver código</a>
@@ -146,8 +145,7 @@
           <div class="project-body">
             <p class="project-kicker">IA · Segurança</p>
             <h3>Detector de phishing em e-mails</h3>
-            <p>Classifica e-mails como phishing ou legítimos e destaca sinais como urgência, links suspeitos e pedidos de dados.</p>
-            <p class="project-result">110 e-mails sintéticos em português. Acurácia de 1,00 na base de teste, com limitações documentadas no README.</p>
+            <p>Classifica e-mails como phishing ou legítimos e destaca os sinais de risco — 110 e-mails sintéticos, acurácia 1,00 no teste.</p>
             <ul class="tags" aria-label="Tecnologias"><li>Python</li><li>scikit-learn</li><li>TF-IDF</li><li>Streamlit</li></ul>
             <div class="project-links">
               <a href="./detector-phishing/">Testar demo</a>
@@ -163,8 +161,7 @@
           <div class="project-body">
             <p class="project-kicker">Web · Inclusão digital</p>
             <h3>Tecnologia para a Terceira Idade</h3>
-            <p>Site com aulas passo a passo, quiz, glossário, ajuda para problemas comuns e recursos de acessibilidade.</p>
-            <p class="project-result">Produto completo no navegador, pensado para leitura simples e uso no celular.</p>
+            <p>Aulas, quiz e glossário acessíveis para idosos, pensados para o celular.</p>
             <ul class="tags" aria-label="Tecnologias"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Acessibilidade</li></ul>
             <div class="project-links">
               <a href="https://math4ez.github.io/Projeto-3-idade/" target="_blank" rel="noopener noreferrer">Abrir site</a>
@@ -181,8 +178,7 @@
           <div class="project-body">
             <p class="project-kicker">App · Organização</p>
             <h3>Organizador de Declaração de IR</h3>
-            <p>Checklist para reunir informes, despesas médicas e comprovantes de previdência antes da declaração anual.</p>
-            <p class="project-result">O repositório público traz a documentação do projeto; o código do app ainda não foi publicado.</p>
+            <p>Checklist de documentos para a declaração anual; código do app ainda não publicado.</p>
             <ul class="tags" aria-label="Tecnologias"><li>Ionic</li><li>Angular</li><li>Firebase</li></ul>
             <div class="project-links">
               <a href="https://github.com/math4ez/Organizador-de-Declaracao-de-Imposto-de-Renda" target="_blank" rel="noopener noreferrer">Ver documentação</a>
@@ -195,8 +191,7 @@
           <div class="project-body">
             <p class="project-kicker">Mobile · Android</p>
             <h3>Ifoot</h3>
-            <p>Protótipo de aplicativo de fast food com login e catálogo, desenvolvido com Ionic, Angular e Firebase.</p>
-            <p class="project-result">Código e APK disponíveis no repositório; não há demo web pública.</p>
+            <p>App de fast food com login e catálogo; código e APK no repositório, sem demo web.</p>
             <ul class="tags" aria-label="Tecnologias"><li>Ionic</li><li>Angular</li><li>Firebase</li></ul>
             <div class="project-links">
               <a href="https://github.com/math4ez/ifoot" target="_blank" rel="noopener noreferrer">Ver código e APK</a>
@@ -209,8 +204,7 @@
           <div class="project-body">
             <p class="project-kicker">Jogo · Web</p>
             <h3>Quiz</h3>
-            <p>Jogo de perguntas com categorias, níveis de dificuldade e tempo para responder.</p>
-            <p class="project-result">330 perguntas em 11 categorias, com demo jogável no navegador.</p>
+            <p>330 perguntas em 11 categorias, com níveis e tempo para responder.</p>
             <ul class="tags" aria-label="Tecnologias"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
             <div class="project-links">
               <a href="https://math4ez.github.io/quiz/" target="_blank" rel="noopener noreferrer">Jogar demo</a>
@@ -454,6 +448,7 @@
         <div class="case-dialog-body">
           <h3 id="caseDialogTitle">Projeto</h3>
           <p id="caseDialogDescription"></p>
+          <ul class="tags case-dialog-tags" id="caseDialogTags" aria-label="Tecnologias usadas"></ul>
           <div class="project-links">
             <a id="caseDialogDemo" href="./assistente-suporte/">Ver demo</a>
             <a id="caseDialogCode" href="https://github.com/math4ez/assistente-suporte-rag" target="_blank" rel="noopener noreferrer">Ver código</a>
@@ -483,6 +478,6 @@
     <a href="#contact">Contato</a>
   </nav>
 
-  <script src="./script.js?v=20261209-case-prints" defer></script>
+  <script src="./script.js?v=20261209-cards-curtos" defer></script>
 </body>
 </html>

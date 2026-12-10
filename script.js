@@ -108,6 +108,7 @@
       image: './assets/assistente-suporte-rag.webp',
       alt: 'Tela do assistente de suporte com RAG respondendo sobre VPN e mostrando as fontes',
       description: 'Responde a partir de procedimentos de TI com busca semântica, aceita upload de documentos e consulta a documentação oficial do Microsoft Learn. Avaliação local: 22 de 22 perguntas.',
+      technologies: ['FastAPI', 'SQLite', 'Streamlit', 'Busca híbrida'],
       demo: './assistente-suporte/',
       code: 'https://github.com/math4ez/assistente-suporte-rag'
     },
@@ -116,6 +117,7 @@
       image: './assets/triagem-ia.webp',
       alt: 'Tela da demo de triagem inteligente classificando um chamado de rede',
       description: 'Classifica chamados por categoria e prioridade, sugere a primeira resposta e envia o registro padronizado ao relatório de SLA. Validação cruzada: 87% em categoria e 61% em prioridade.',
+      technologies: ['Python', 'TF-IDF', 'LogisticRegression'],
       demo: './triagem-ia/',
       code: 'https://github.com/math4ez/triagem-ia-chamados-suporte'
     },
@@ -124,6 +126,7 @@
       image: './assets/relatorio-chamados.webp',
       alt: 'Tela do gerador automático de relatório de chamados com indicadores de resolução e SLA',
       description: 'Recebe o CSV da triagem por IA ou uma exportação comum e gera indicadores de volume, resolução, tempo médio e SLA. Na demo: 240 chamados sintéticos, 87,1% resolvidos e 86,6% dentro do SLA.',
+      technologies: ['Python', 'pandas', 'openpyxl', 'Streamlit'],
       demo: './relatorio-chamados/',
       code: 'https://github.com/math4ez/relatorio-automatico-chamados-suporte'
     }
@@ -140,6 +143,12 @@
         caseDialogTrigger = button;
         document.getElementById('caseDialogTitle').textContent = project.title;
         document.getElementById('caseDialogDescription').textContent = project.description;
+        const tags = document.getElementById('caseDialogTags');
+        tags.replaceChildren(...(project.technologies || []).map((tech) => {
+          const item = document.createElement('li');
+          item.textContent = tech;
+          return item;
+        }));
         const image = document.getElementById('caseDialogImage');
         image.src = project.image;
         image.alt = project.alt;
