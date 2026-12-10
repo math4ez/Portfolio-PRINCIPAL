@@ -125,7 +125,7 @@
       title: 'Relatório automático de chamados',
       image: './assets/relatorio-chamados.webp',
       alt: 'Tela do gerador automático de relatório de chamados com indicadores de resolução e SLA',
-      description: 'Recebe o CSV da triagem por IA ou uma exportação comum e gera indicadores de volume, resolução, tempo médio e SLA. Na demo: 240 chamados sintéticos, 87,1% resolvidos e 86,6% dentro do SLA.',
+      description: 'Recebe o CSV da triagem por IA ou uma exportação comum e gera indicadores de volume, resolução, tempo médio e SLA. Na demo: 24.918 incidentes reais anonimizados (UCI, CC BY 4.0), tempo médio de 178,2 h (mediana 22,1 h) e 63,4% dentro do SLA.',
       technologies: ['Python', 'pandas', 'openpyxl', 'Streamlit'],
       demo: './relatorio-chamados/',
       code: 'https://github.com/math4ez/relatorio-automatico-chamados-suporte'
