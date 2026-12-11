@@ -164,10 +164,11 @@
           </div>
           <div class="project-body">
             <p class="project-kicker">Automação · Suporte · Projeto real</p>
-            <h3>Controle de fila de chamados GLPI</h3>
+            <h3><button class="flow-step-open" type="button" data-case-project="fila" aria-haspopup="dialog"><strong>Controle de fila de chamados GLPI</strong><small>Ver prints</small></button></h3>
             <p>Painel em uso real no TRT1: extensão lê a fila do GLPI e mostra carga por técnico, SLA e modo TV. Painel privado, sem demo pública.</p>
             <ul class="tags" aria-label="Tecnologias"><li>Apps Script</li><li>Extensão Chromium</li><li>GLPI</li><li>Automação</li></ul>
             <div class="project-links">
+              <button class="case-print-link" type="button" data-case-project="fila" aria-haspopup="dialog">Ver prints</button>
               <a href="https://github.com/math4ez/controle-fila-chamados-glpi" target="_blank" rel="noopener noreferrer">Ver código</a>
             </div>
           </div>
@@ -462,6 +463,11 @@
       <div class="case-dialog-panel">
         <button class="case-dialog-close" id="caseDialogClose" type="button" aria-label="Fechar print do projeto">×</button>
         <img id="caseDialogImage" src="./assets/assistente-suporte-rag.webp" alt="" width="800" height="450">
+        <div class="case-dialog-gallery" id="caseDialogGallery" hidden>
+          <button type="button" id="caseDialogPrev" aria-label="Print anterior">‹ Anterior</button>
+          <span id="caseDialogCounter" aria-live="polite">1 de 1</span>
+          <button type="button" id="caseDialogNext" aria-label="Próximo print">Próxima ›</button>
+        </div>
         <div class="case-dialog-body">
           <h3 id="caseDialogTitle">Projeto</h3>
           <p id="caseDialogDescription"></p>

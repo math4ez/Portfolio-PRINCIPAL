@@ -129,13 +129,45 @@
       technologies: ['Python', 'pandas', 'openpyxl', 'Streamlit'],
       demo: './relatorio-chamados/',
       code: 'https://github.com/math4ez/relatorio-automatico-chamados-suporte'
+    },
+    fila: {
+      title: 'Controle de fila de chamados GLPI',
+      images: [
+        { src: './assets/controle-fila-glpi.svg', alt: 'Print do painel principal com dados fictícios: aguardando, em atendimento, concluídos, SLA vencido, carga por técnico e lista de chamados' },
+        { src: './assets/controle-fila-glpi-tv.svg', alt: 'Print do modo TV com dados fictícios: gráfico de pizza dos indicadores e chamados por técnico' },
+        { src: './assets/controle-fila-glpi-relatorio.svg', alt: 'Print do relatório da operação com dados fictícios: totais de 7 dias, gráfico de chamados por dia e concluídos por técnico' }
+      ],
+      description: 'Painel em uso real no TRT1, sem demo pública: os prints usam dados fictícios e o painel real é privado. Extensão Chromium lê a fila do GLPI a cada 5 segundos e o Apps Script mostra carga por técnico, SLA por prioridade no expediente, modo TV, histórico diário e relatórios de 7/30 dias.',
+      technologies: ['Apps Script', 'Extensão Chromium', 'GLPI', 'Automação'],
+      demo: '',
+      code: 'https://github.com/math4ez/controle-fila-chamados-glpi'
     }
   };
   const caseDialog = document.getElementById('caseDialog');
   const caseDialogClose = document.getElementById('caseDialogClose');
   let caseDialogTrigger = null;
+  let caseGalleryImages = [];
+  let caseGalleryIndex = 0;
+
+  function renderCaseGallery() {
+    const current = caseGalleryImages[caseGalleryIndex];
+    if (!current) return;
+    const image = document.getElementById('caseDialogImage');
+    image.src = current.src;
+    image.alt = current.alt;
+    document.getElementById('caseDialogCounter').textContent = `${caseGalleryIndex + 1} de ${caseGalleryImages.length}`;
+    document.getElementById('caseDialogGallery').hidden = caseGalleryImages.length < 2;
+  }
 
   if (caseDialog && caseDialogClose) {
+    document.getElementById('caseDialogPrev')?.addEventListener('click', () => {
+      caseGalleryIndex = (caseGalleryIndex - 1 + caseGalleryImages.length) % caseGalleryImages.length;
+      renderCaseGallery();
+    });
+    document.getElementById('caseDialogNext')?.addEventListener('click', () => {
+      caseGalleryIndex = (caseGalleryIndex + 1) % caseGalleryImages.length;
+      renderCaseGallery();
+    });
     document.querySelectorAll('[data-case-project]').forEach((button) => {
       button.addEventListener('click', () => {
         const project = caseProjects[button.dataset.caseProject];
@@ -149,10 +181,12 @@
           item.textContent = tech;
           return item;
         }));
-        const image = document.getElementById('caseDialogImage');
-        image.src = project.image;
-        image.alt = project.alt;
-        document.getElementById('caseDialogDemo').href = project.demo;
+        caseGalleryImages = project.images || [{ src: project.image, alt: project.alt }];
+        caseGalleryIndex = 0;
+        renderCaseGallery();
+        const demoLink = document.getElementById('caseDialogDemo');
+        demoLink.hidden = !project.demo;
+        if (project.demo) demoLink.href = project.demo;
         document.getElementById('caseDialogCode').href = project.code;
         caseDialog.showModal();
         caseDialogClose.focus();

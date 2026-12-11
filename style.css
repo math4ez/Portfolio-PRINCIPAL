@@ -536,4 +536,10 @@ body {
   background: rgba(16,19,18,.88); color: var(--text); font-size: 1.5rem; line-height: 1; cursor: pointer;
 }
 .case-dialog-close:hover { border-color: var(--accent); color: var(--accent); }
+.case-print-link { padding: 0; border: 0; background: none; color: var(--accent); font: inherit; font-weight: 850; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+.case-print-link:hover { color: var(--text); }
+.case-dialog-gallery { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 22px 0; color: var(--muted); font-size: .9rem; }
+.case-dialog-gallery[hidden] { display: none; }
+.case-dialog-gallery button { padding: 6px 12px; border: 1px solid var(--border); border-radius: 999px; background: var(--card-2); color: var(--text); font: inherit; font-weight: 700; cursor: pointer; }
+.case-dialog-gallery button:hover { border-color: var(--accent); color: var(--accent); }
 @media (max-width: 640px) { .case-dialog-body { padding: 16px 18px 20px; } }
