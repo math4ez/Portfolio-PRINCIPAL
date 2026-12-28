@@ -125,7 +125,7 @@
           <button id="indexButton" type="button">Indexar documento</button>
           <button id="semanticButton" type="button">Ativar busca semântica</button>
         </div>
-        <p class="upload-status" id="uploadStatus">Busca lexical ativa. A busca semântica baixa um modelo multíngue de cerca de 118 MB na primeira vez.</p>
+        <p class="upload-status" id="uploadStatus">Busca lexical ativa. A busca semântica baixa um modelo multilíngue de cerca de 118 MB na primeira vez.</p>
         <div class="uploaded-list" id="uploadedList"></div>
       </div>
       </details>
@@ -152,7 +152,7 @@
       <div class="feedback" id="feedback"><p>Esta resposta ajudou?</p><div class="feedback-actions"><button type="button" data-helpful="true">Sim, resolveu</button><button type="button" data-helpful="false">Não resolveu</button></div></div>
     </aside>
   </div>
-  <section class="method"><h2>Como funciona</h2><p>A base começa com 12 procedimentos fictícios divididos em 48 trechos e aceita novos documentos TXT, Markdown, PDF e DOCX. A versão em Python usa embeddings multíngues MiniLM, busca híbrida semântica/lexical, SQLite para documentos enviados e vetores, além de geração opcional com LLM. Nesta demo, o upload e a resposta extrativa rodam no navegador; a busca semântica é opcional porque baixa um modelo de cerca de 118 MB na primeira ativação. Com a opção ativada, a demo também consulta em tempo real a documentação oficial pelo Microsoft Learn MCP e mostra os links das fontes.</p></section>
+  <section class="method"><h2>Como funciona</h2><p>A base começa com 12 procedimentos fictícios divididos em 48 trechos e aceita novos documentos TXT, Markdown, PDF e DOCX. A versão em Python usa embeddings multilíngues MiniLM, busca híbrida semântica/lexical, SQLite para documentos enviados e vetores, além de geração opcional com LLM. Nesta demo, o upload e a resposta extrativa rodam no navegador; a busca semântica é opcional porque baixa um modelo de cerca de 118 MB na primeira ativação. Com a opção ativada, a demo também consulta em tempo real a documentação oficial pelo Microsoft Learn MCP e mostra os links das fontes.</p></section>
   <footer><span>Projeto de <a href="https://math4ez.github.io/Portfolio-PRINCIPAL/">Matheus Brasil</a></span><span>Base fictícia, sem procedimentos internos do TRT1-RJ.</span></footer>
 </main>
 <script>
@@ -467,7 +467,7 @@ async function enableSemanticSearch(){
   const button=document.getElementById('semanticButton');
   const status=document.getElementById('uploadStatus');
   if(semanticExtractor){status.textContent='Busca semântica já está ativa.';return;}
-  button.disabled=true;status.textContent='Carregando modelo semântico multíngue...';
+  button.disabled=true;status.textContent='Carregando modelo semântico multilíngue...';
   try{
     const {pipeline}=await import('https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.8.1');
     semanticExtractor=await pipeline('feature-extraction','Xenova/paraphrase-multilingual-MiniLM-L12-v2',{
