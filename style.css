@@ -491,6 +491,8 @@ body {
 }
 .flow-steps p { margin: 5px 0 8px; color: var(--muted); font-size: .94rem; }
 .flow-steps a { color: var(--accent); font-weight: 850; text-underline-offset: 4px; }
+.flow-step-links { display: flex; flex-wrap: wrap; gap: 14px; }
+.flow-steps a:hover { color: var(--text); }
 @media (max-width: 800px) { .flow-steps { grid-template-columns: 1fr; } .flow-case { padding: 18px; } }
 
 .recommendation-strip { padding: 0 0 clamp(30px, 4vw, 44px); }
