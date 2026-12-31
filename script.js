@@ -134,8 +134,8 @@
       title: 'Controle de fila de chamados GLPI',
       images: [
         { src: './assets/painel-glpi-principal.webp', alt: 'Interface real do painel principal com dados de exemplo: indicadores, vez de atender, chamados com SLA e carga por técnico' },
-        { src: './assets/painel-glpi-vez.webp', alt: 'Detalhe da automação da vez com dados de exemplo: próximo destacado, já atendeu com previsão de pulo, pausado e quem ainda não chegou' },
-        { src: './assets/painel-glpi-equipe.webp', alt: 'Gerenciar equipe e histórico da vez, interface real com dados de exemplo' },
+        { src: './assets/painel-glpi-vez.webp?v=2', alt: 'Detalhe da automação da vez com dados de exemplo: próximo destacado, já atendeu com previsão de pulo, pausado e quem ainda não chegou' },
+        { src: './assets/painel-glpi-equipe.webp?v=2', alt: 'Gerenciar equipe e histórico da vez, interface real com dados de exemplo' },
         { src: './assets/painel-glpi-tv.webp', alt: 'Modo TV com dados de exemplo: próximo a atender, sequência, alerta de SLA, donut do dia e chamados por técnico' },
         { src: './assets/painel-glpi-relatorio.webp', alt: 'Relatório de 7 dias com dados de exemplo: totais, SLA cumprido, tempo médio, chamados por dia, pico e por técnico' }
       ],
