@@ -137,7 +137,7 @@
         { src: './assets/controle-fila-glpi-tv.svg', alt: 'Print do modo TV com dados fictícios: gráfico de pizza dos indicadores e chamados por técnico' },
         { src: './assets/controle-fila-glpi-relatorio.svg', alt: 'Print do relatório da operação com dados fictícios: totais de 7 dias, gráfico de chamados por dia e concluídos por técnico' }
       ],
-      description: 'Painel em uso real no TRT1, sem demo pública: os prints usam dados fictícios e o painel real é privado. Extensão Chromium lê a fila do GLPI a cada 15 segundos e o Apps Script mostra carga por técnico, SLA por prioridade no expediente, modo TV, histórico diário e relatórios de 7/30 dias.',
+      description: 'Painel v39 + extensão v2.3.4 em uso real no TRT1 com equipe de 11 técnicos, sem demo pública: prints com dados fictícios e painel real privado. A extensão lê a fila do GLPI a cada 30 segundos, com alimentador único e leitura segura em 2 leituras; o Apps Script controla a vez (último a chegar atende primeiro, só o 1º gira, “já atendeu” é pulado), carga, SLA, modo TV e relatórios de 7/30 dias. Sem IA nem API do GLPI em produção: automação por regras.',
       technologies: ['Apps Script', 'Extensão Chromium', 'GLPI', 'Automação'],
       demo: '',
       code: 'https://github.com/math4ez/controle-fila-chamados-glpi'
