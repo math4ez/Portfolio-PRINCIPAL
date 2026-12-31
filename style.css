@@ -126,7 +126,7 @@ h3 { margin: 0; font-size: 1.28rem; }
   border: 1px solid var(--border); border-radius: var(--radius); background: var(--card);
 }
 .project-card[hidden] { display: none; }
-.project-card > img, .project-visual { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: var(--card-2); }
+.project-card > img, .project-visual { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: contain; background: #0b1220; }
 .document-visual {
   display: flex; flex-direction: column; justify-content: center; gap: 14px; padding: 24px;
   background: linear-gradient(135deg, #17352a, #141a17 68%);
@@ -525,7 +525,7 @@ body {
 }
 .case-dialog::backdrop { background: rgba(4, 8, 6, .78); }
 .case-dialog-panel { position: relative; overflow: auto; max-height: calc(100dvh - 34px); }
-.case-dialog-panel > img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: var(--card-2); }
+.case-dialog-panel > img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: contain; background: #0b1220; }
 .case-dialog-body { padding: 20px 22px 24px; }
 .case-dialog-body h3 { margin: 0; font-size: 1.3rem; }
 .case-dialog-body p { margin: 10px 0 0; color: var(--muted); }
